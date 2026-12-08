@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
 "POT-Creation-Date: 2026-12-09 01:25+0900\n"
-"PO-Revision-Date: 2026-12-09 01:44+0900\n"
+"PO-Revision-Date: 2026-12-09 02:06+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
 "Language: ja\n"
@@ -2291,17 +2291,25 @@ msgid ""
 "`require` and `remove`, which by default refuse to install versions affected "
 "by an advisory (see the [policy](06-config.md#policy) config)."
 msgstr ""
+"Composerはすべての依存関係についてのセキュリティ勧告を構成されたリポジトリか"
+"ら取得しますが、このリポジトリはほとんどのパッケージに関して[packagist.orgの"
+"API](https://packagist.org/apidoc#list-security-advisories)を意味します。\n"
+"これが発生するのは利用者が`composer audit`を走らせるときですが、`composer "
+"update`、`require`、`remove`の最中もそうであり、これらは既定で勧告で影響を受"
+"けるとされる版のインストールを拒否するものです（[方針](06-config.md#policy)の"
+"構成を参照）。"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:210
 msgid "Packagist aggregates security advisories from multiple sources:"
-msgstr ""
+msgstr "Packagistは複数の源泉からセキュリティ勧告を収集します。"
 
 #. type: Bullet: '- '
 #: ../doc/02-libraries.md:213
 msgid ""
 "[GitHub Security Advisories](#creating-and-publishing-an-advisory-on-github)"
 msgstr ""
+"[GitHubセキュリティ勧告](#creating-and-publishing-an-advisory-on-github)"
 
 #. type: Bullet: '- '
 #: ../doc/02-libraries.md:213
@@ -2309,11 +2317,12 @@ msgid ""
 "[FriendsOfPHP Security Advisories](#registering-an-advisory-with-"
 "friendsofphp)"
 msgstr ""
+"[FriendsOfPHPのセキュリティ勧告](#registering-an-advisory-with-friendsofphp)"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:215
 msgid "It doesn't retrieve published advisories from your repository itself."
-msgstr ""
+msgstr "リポジトリ自体から公開された勧告は取得しません。"
 
 #. type: Title ###
 #: ../doc/02-libraries.md:216
@@ -2329,6 +2338,10 @@ msgid ""
 "advisories/working-with-repository-security-advisories/creating-a-repository-"
 "security-advisory)  from the repository's security tab."
 msgstr ""
+"GitHubを使ってライブラリのコードをホストしているなら、リポジトリのセキュリ"
+"ティのタブから[セキュリティ勧告を作成](https://docs.github.com/en/code-"
+"security/security-advisories/working-with-repository-security-advisories/"
+"creating-a-repository-security-advisory)できます。"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:225
@@ -2337,6 +2350,10 @@ msgid ""
 "this advisory. Please note it does NOT mean that users of your library will "
 "immediately get notified."
 msgstr ""
+"これにより結果として一意なurlとこの勧告を参照するために使えるGHSA-IDが得られ"
+"ます。\n"
+"なお、ライブラリの使用者が直ちに通知を受けるわけでは「ない」ことにご留意くだ"
+"さい。"
 
 #. type: Title ###
 #: ../doc/02-libraries.md:226
@@ -2357,6 +2374,15 @@ msgid ""
 "security-advisories), but in practice this may take significantly longer "
 "given that these reports are reviewed manually."
 msgstr ""
+"いったんGitHubでセキュリティ勧告を[作成して公開](#creating-and-publishing-an-"
+"advisory-on-github)したら、[GitHub勧告データベース](https://github.com/"
+"github/advisory-database)に自動で出現する「かも」しれません。\n"
+"文書によれば、「GitHubは公開されたセキュリティ勧告を1つ1つ校閲します」とあ"
+"り、[これには最大72時間掛かる可能性がある](https://docs.github.com/en/code-"
+"security/concepts/vulnerability-reporting-and-management/repository-security-"
+"advisories#dependabot-alerts-for-published-security-advisories)ことに言及して"
+"いますが、こうした報告が手動で校閲されていることを考えれば、実際にはこれには"
+"著しく長く掛かるかもしれません。"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:240
@@ -2366,6 +2392,10 @@ msgid ""
 "also add your advisory to that repository to make sure it is visible to "
 "users as soon as possible."
 msgstr ""
+"`github/advisory-database`リポジトリにも`friendsofphp/security-advisories`リ"
+"ポジトリからの勧告が含まれます。\n"
+"そうしたわけで、ご自身の勧告をそちらのリポジトリにも追加し、できるだけ早く確"
+"実に利用者の目に見える形にすることを推奨します。"
 
 #. type: Title ###
 #: ../doc/02-libraries.md:241
@@ -2381,6 +2411,11 @@ msgid ""
 "using the guide in their README. Once this Pull Request is merged, "
 "packagist.org syncs the new advisory shortly after."
 msgstr ""
+"`friendsofphp/security-advisories`[リポジトリ](https://github.com/"
+"FriendsOfPHP/security-advisories)に勧告を追加するには、README中の手引きを使っ"
+"てプルリクエストを送ってください。\n"
+"ひとたびこのプルリクエストがマージされれば、packagist.orgはそのすぐ後に新しい"
+"勧告を同期します。"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:250
@@ -2388,6 +2423,8 @@ msgid ""
 "This will also eventually result in the advisory ending up in the `github/"
 "advisory-database` repository if it's not in there already."
 msgstr ""
+"またこれは、最終的な結果として、まだ`github/advisory-database`になければ、勧"
+"告はそのリポジトリに落ち着くことになります。"
 
 #. type: Title ###
 #: ../doc/02-libraries.md:251
@@ -2402,6 +2439,9 @@ msgid ""
 "searching for the PKSA, CVE or GHSA IDs in the [Security Advisories search]"
 "(https://packagist.org/security-advisories/)."
 msgstr ""
+"あるセキュリティ勧告がPackagist.orgで既知のものかどうかを見るには、[セキュリ"
+"ティ勧告の検索](https://packagist.org/security-advisories/)でPKSA、CVE、GHSA "
+"IDで検索できます。"
 
 #. type: Title ###
 #: ../doc/02-libraries.md:257
@@ -2420,6 +2460,13 @@ msgid ""
 "and will also immediately be picked up by other alerting services like "
 "[Private Packagist](https://packagist.com)."
 msgstr ""
+"Dependabotは現在、`github/advisory-database`のみを勧告の源泉として使いま"
+"す。\n"
+"公開された勧告がそこになければ、dependabotの契機になりません。\n"
+"これを解決するには、勧告を[`friendsofphp/security-advisories`](#registering-"
+"an-advisory-with-friendsofphp)リポジトリへ公開すること。\n"
+"そうすれば少なくともComposerは必ず警告し、また直ちに[私有Packagist](https://"
+"packagist.com)のような他の勧告のサービスにより拾われることになります。"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:266
@@ -16843,7 +16890,7 @@ msgid ""
 msgstr ""
 "> 全てのコードの貢献は、コミット権限をもつ人を含めて、プルリクエストを通じて行われます。\n"
 "> マージ前に中核開発者による承認がなされなければなりません。\n"
-"> これは全てのコードに適切なレビューを確実に行うためです。\n"
+"> これは全てのコードに適切な校閲を確実に行うためです。\n"
 ">\n"
 "> プロジェクトをフォークし、機能ブランチを作成し、そしてプルリクエストを送ってください。\n"
 ">\n"

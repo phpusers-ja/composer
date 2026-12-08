@@ -174,74 +174,49 @@ git archive branchName --format zip -o file.zip
 
 ### 勧告についてどう利用者は通知を受けるか
 
-Composer retrieves security advisories for all dependencies from the
-configured repositories, which for most packages means the [packagist.org
-API](https://packagist.org/apidoc#list-security-advisories). This happens
-when users run `composer audit`, but also during `composer update`,
-`require` and `remove`, which by default refuse to install versions affected
-by an advisory (see the [policy](06-config.md#policy) config).
+Composerはすべての依存関係についてのセキュリティ勧告を構成されたリポジトリから取得しますが、このリポジトリはほとんどのパッケージに関して[packagist.orgのAPI](https://packagist.org/apidoc#list-security-advisories)を意味します。
+これが発生するのは利用者が`composer audit`を走らせるときですが、`composer
+update`、`require`、`remove`の最中もそうであり、これらは既定で勧告で影響を受けるとされる版のインストールを拒否するものです（[方針](06-config.md#policy)の構成を参照）。
 
-Packagist aggregates security advisories from multiple sources:
+Packagistは複数の源泉からセキュリティ勧告を収集します。
 
-- [GitHub Security
-  Advisories](#creating-and-publishing-an-advisory-on-github)
-- [FriendsOfPHP Security
-  Advisories](#registering-an-advisory-with-friendsofphp)
+- [GitHubセキュリティ勧告](#creating-and-publishing-an-advisory-on-github)
+- [FriendsOfPHPのセキュリティ勧告](#registering-an-advisory-with-friendsofphp)
 
-It doesn't retrieve published advisories from your repository itself.
+リポジトリ自体から公開された勧告は取得しません。
 
 ### GitHubでの勧告の作成と公開
 
-If you are using GitHub to host the code for your library, you can [create a
-security
-advisory](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/creating-a-repository-security-advisory)
-from the repository's security tab.
+GitHubを使ってライブラリのコードをホストしているなら、リポジトリのセキュリティのタブから[セキュリティ勧告を作成](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/creating-a-repository-security-advisory)できます。
 
-This will result in a unique url and GHSA-ID that can be used to reference
-this advisory. Please note it does NOT mean that users of your library will
-immediately get notified.
+これにより結果として一意なurlとこの勧告を参照するために使えるGHSA-IDが得られます。
+なお、ライブラリの使用者が直ちに通知を受けるわけでは「ない」ことにご留意ください。
 
 ### GitHubセキュリティ勧告がどう拾われるか
 
-Once you have [created and
-published](#creating-and-publishing-an-advisory-on-github)  a security
-advisory on GitHub, it MIGHT automatically show up in the [GitHub advisory
-database](https://github.com/github/advisory-database). According to
-documentation, "GitHub will review each published security advisory", and
-mentions [this might take up to 72
-hours](https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/repository-security-advisories#dependabot-alerts-for-published-security-advisories),
-but in practice this may take significantly longer given that these reports
-are reviewed manually.
+いったんGitHubでセキュリティ勧告を[作成して公開](#creating-and-publishing-an-advisory-on-github)したら、[GitHub勧告データベース](https://github.com/github/advisory-database)に自動で出現する「かも」しれません。
+文書によれば、「GitHubは公開されたセキュリティ勧告を1つ1つ校閲します」とあり、[これには最大72時間掛かる可能性がある](https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/repository-security-advisories#dependabot-alerts-for-published-security-advisories)ことに言及していますが、こうした報告が手動で校閲されていることを考えれば、実際にはこれには著しく長く掛かるかもしれません。
 
-The `github/advisory-database` repository also includes advisories from the
-`friendsofphp/security-advisories` repository. As such, it is recommended to
-also add your advisory to that repository to make sure it is visible to
-users as soon as possible.
+`github/advisory-database`リポジトリにも`friendsofphp/security-advisories`リポジトリからの勧告が含まれます。
+そうしたわけで、ご自身の勧告をそちらのリポジトリにも追加し、できるだけ早く確実に利用者の目に見える形にすることを推奨します。
 
 ### FriendsOfPHPで勧告を登録
 
-To add an advisory to the `friendsofphp/security-advisories`
-[repository](https://github.com/FriendsOfPHP/security-advisories), open a
-Pull Request using the guide in their README. Once this Pull Request is
-merged, packagist.org syncs the new advisory shortly after.
+`friendsofphp/security-advisories`[リポジトリ](https://github.com/FriendsOfPHP/security-advisories)に勧告を追加するには、README中の手引きを使ってプルリクエストを送ってください。
+ひとたびこのプルリクエストがマージされれば、packagist.orgはそのすぐ後に新しい勧告を同期します。
 
-This will also eventually result in the advisory ending up in the
-`github/advisory-database` repository if it's not in there already.
+またこれは、最終的な結果として、まだ`github/advisory-database`になければ、勧告はそのリポジトリに落ち着くことになります。
 
 ### packagist.orgでの勧告の発見可能性を検証
 
-You can see if a security advisory is already known to Packagist.org by
-searching for the PKSA, CVE or GHSA IDs in the [Security Advisories
-search](https://packagist.org/security-advisories/).
+あるセキュリティ勧告がPackagist.orgで既知のものかどうかを見るには、[セキュリティ勧告の検索](https://packagist.org/security-advisories/)でPKSA、CVE、GHSA
+IDで検索できます。
 
 ### どうしてGitHubのDependabotがライブラリの勧告の利用者に通知しないのですか？
 
-Dependabot currently only uses the `github/advisory-database` repository as
-a source of advisories. If your published advisory is not in there, it won't
-trigger dependabot. To resolve this, publish your advisory to the
-[`friendsofphp/security-advisories`](#registering-an-advisory-with-friendsofphp)
-repository. That will at least ensure that Composer warns, and will also
-immediately be picked up by other alerting services like [Private
-Packagist](https://packagist.com).
+Dependabotは現在、`github/advisory-database`のみを勧告の源泉として使います。
+公開された勧告がそこになければ、dependabotの契機になりません。
+これを解決するには、勧告を[`friendsofphp/security-advisories`](#registering-an-advisory-with-friendsofphp)リポジトリへ公開すること。
+そうすれば少なくともComposerは必ず警告し、また直ちに[私有Packagist](https://packagist.com)のような他の勧告のサービスにより拾われることになります。
 
 &larr; [基本的な使い方](01-basic-usage.md) |  [コマンドラインインターフェース](03-cli.md) &rarr;
