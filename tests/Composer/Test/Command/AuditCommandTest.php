@@ -49,7 +49,7 @@ class AuditCommandTest extends TestCase
 
     public function testAuditPackageWithNoSecurityVulnerabilities(): void
     {
-        $this->initTempComposer();
+        $this->initTempComposer(['repositories' => []]);
         $packages = [self::getPackage()];
         $this->createInstalledJson($packages);
         $this->createComposerLock($packages);
@@ -75,6 +75,70 @@ class AuditCommandTest extends TestCase
             'No installed packages found. Please run "composer install" before running "audit"',
             trim($appTester->getDisplay(true))
         );
+    }
+
+    public function testErrorAuditLockedWithNoLockedPackages(): void
+    {
+        $this->initTempComposer(['require' => ['dummy/pkg' => '1.0.0']]);
+        $this->createComposerLock();
+
+        $appTester = $this->getApplicationTester();
+        $appTester->run(['command' => 'audit', '--locked' => true]);
+
+        self::assertSame(Auditor::STATUS_FAILED, $appTester->getStatusCode());
+        self::assertStringContainsString('run "composer update"', trim($appTester->getDisplay(true)));
+    }
+
+    public function testSuccessfulResponseCodeWhenOnlyPlatformPackagesAreRequired(): void
+    {
+        $this->initTempComposer(['require' => ['php' => '*'], 'require-dev' => ['ext-json' => '*']]);
+        $this->createComposerLock();
+
+        $appTester = $this->getApplicationTester();
+        $appTester->run(['command' => 'audit', '--locked' => true]);
+
+        $appTester->assertCommandIsSuccessful();
+        self::assertEquals('No packages - skipping audit.', trim($appTester->getDisplay(true)));
+    }
+
+    public function testSuccessfulResponseCodeWhenOnlyPlatformPackagesAreInstalled(): void
+    {
+        $this->initTempComposer(['require' => ['php' => '*', 'ext-json' => '*']]);
+        $this->createInstalledJson();
+
+        $appTester = $this->getApplicationTester();
+        $appTester->run(['command' => 'audit']);
+
+        $appTester->assertCommandIsSuccessful();
+        self::assertEquals('No packages - skipping audit.', trim($appTester->getDisplay(true)));
+    }
+
+    public function testNoDevIgnoresMissingDevRequires(): void
+    {
+        $this->initTempComposer(['require' => ['php' => '*'], 'require-dev' => ['dummy/pkg' => '1.0.0']]);
+        $this->createInstalledJson();
+
+        $appTester = $this->getApplicationTester();
+        $appTester->run(['command' => 'audit', '--no-dev' => true]);
+        $appTester->assertCommandIsSuccessful();
+
+        $appTester->run(['command' => 'audit']);
+        self::assertSame(Auditor::STATUS_FAILED, $appTester->getStatusCode());
+    }
+
+    public function testSuccessfulResponseCodeWhenRequiresAreProvidedByRootPackage(): void
+    {
+        $this->initTempComposer([
+            'require' => ['acme/foo' => '*', 'acme/bar' => '*'],
+            'provide' => ['acme/foo' => '1.0.0'],
+            'replace' => ['acme/bar' => 'self.version'],
+        ]);
+
+        $appTester = $this->getApplicationTester();
+        $appTester->run(['command' => 'audit']);
+
+        $appTester->assertCommandIsSuccessful();
+        self::assertEquals('No packages - skipping audit.', trim($appTester->getDisplay(true)));
     }
 
     public function testAuditPackageWithNoDevOptionPassed(): void
@@ -283,7 +347,7 @@ class AuditCommandTest extends TestCase
 
     public function testAbandonedReplacementIsPrintedLiterally(): void
     {
-        $this->initTempComposer();
+        $this->initTempComposer(['repositories' => []]);
         $package = self::getPackage('vendor/pkg');
         $package->setAbandoned('<fg=foo>new/pkg</>');
         $this->createInstalledJson([$package]);
