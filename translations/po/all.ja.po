@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
 "POT-Creation-Date: 2026-12-09 01:25+0900\n"
-"PO-Revision-Date: 2026-11-28 00:41+0900\n"
+"PO-Revision-Date: 2026-12-09 01:44+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
 "Language: ja\n"
@@ -1950,6 +1950,11 @@ msgid ""
 "archives using `export-ignore`, see [Light-weight distribution packages]"
 "(#light-weight-distribution-packages)."
 msgstr ""
+"この保護はライブラリ自体の作業のみを押さえるものです。\n"
+"固定ファイルには、そのライブラリに依存するプロジェクトには効果がなく、制約の"
+"許す限りどんな版であれインストールします。\n"
+"したがって`export-ignore`を使ってdistアーカイブから除外できるのですが、そのこ"
+"とは[軽量の配布パッケージ](#light-weight-distribution-packages)を参照。"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:84
@@ -1962,6 +1967,14 @@ msgid ""
 "write permissions (e.g. to your repository), and do not run `composer "
 "update` in any build or release steps."
 msgstr ""
+"利用者が固定された版を得ることはないので、固定ファイルを最新にし続け、また"
+"`composer update`（そして`composer update --prefer-lowest`）つきでCIジョブを"
+"走らせて、新しいリリースから壊れるかどうかや、低すぎる下界条件を捕捉するこ"
+"と。\n"
+"これらのジョブは固定されない版をインストールするので、[冷却期間](06-"
+"config.md#cooldown)を構成することを検討され、機密情報や（例えばリポジトリへ"
+"の）書き込み許可へのアクセスを与えず、構築やリリースのどの工程でも`composer "
+"update`を走らせないこと。"
 
 #. type: Title ##
 #: ../doc/02-libraries.md:85
@@ -2256,12 +2269,17 @@ msgid ""
 "see the release, but most will not know they need to update to fix the "
 "underlying vulnerability."
 msgstr ""
+"脆弱性がご自身で管理するライブラリに存在するとき、その脆弱性を直して新しいリ"
+"リースを公開できます。\n"
+"リポジトリを見ている利用者はリリースに気づくかもしれませんが、ほとんどの人"
+"は、その潜んでいる脆弱性を直すために更新する必要があることを知らないでしょ"
+"う。"
 
 #. type: Title ###
 #: ../doc/02-libraries.md:200
 #, no-wrap
 msgid "How users get notified about advisories"
-msgstr ""
+msgstr "勧告についてどう利用者は通知を受けるか"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:208
@@ -2301,7 +2319,7 @@ msgstr ""
 #: ../doc/02-libraries.md:216
 #, no-wrap
 msgid "Creating and publishing an advisory on GitHub"
-msgstr ""
+msgstr "GitHubでの勧告の作成と公開"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:221
@@ -2324,7 +2342,7 @@ msgstr ""
 #: ../doc/02-libraries.md:226
 #, no-wrap
 msgid "How GitHub Security Advisories are picked up"
-msgstr ""
+msgstr "GitHubセキュリティ勧告がどう拾われるか"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:235
@@ -2353,7 +2371,7 @@ msgstr ""
 #: ../doc/02-libraries.md:241
 #, no-wrap
 msgid "Registering an advisory with FriendsOfPHP"
-msgstr ""
+msgstr "FriendsOfPHPで勧告を登録"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:247
@@ -2375,7 +2393,7 @@ msgstr ""
 #: ../doc/02-libraries.md:251
 #, no-wrap
 msgid "Verifying advisory discoverability on packagist.org"
-msgstr ""
+msgstr "packagist.orgでの勧告の発見可能性を検証"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:256
@@ -2389,7 +2407,7 @@ msgstr ""
 #: ../doc/02-libraries.md:257
 #, no-wrap
 msgid "Why is GitHub's Dependabot not notifying users of my library's advisory?"
-msgstr ""
+msgstr "どうしてGitHubのDependabotがライブラリの勧告の利用者に通知しないのですか？"
 
 #. type: Plain text
 #: ../doc/02-libraries.md:265

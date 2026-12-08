@@ -57,19 +57,14 @@ Composerがタグとブランチを扱う方法とパッケージのバージョ
 これにより、チームが常に同じ依存関係の版に対してテストする助けになり、伝播してくるサプライチェーン攻撃を防止することに役立つことがあります。
 というのも、新しく公開された（悪意のある可能性のある）依存関係の版は、陽に更新しない限りは、CIや開発環境へ取り込まれないので。
 
-This protection only covers working on the library itself. The lock file has
-no effect on projects that depend on your library, they install whatever
-versions your constraints allow. You can therefore exclude it from dist
-archives using `export-ignore`, see [Light-weight distribution
-packages](#light-weight-distribution-packages).
+この保護はライブラリ自体の作業のみを押さえるものです。
+固定ファイルには、そのライブラリに依存するプロジェクトには効果がなく、制約の許す限りどんな版であれインストールします。
+したがって`export-ignore`を使ってdistアーカイブから除外できるのですが、そのことは[軽量の配布パッケージ](#light-weight-distribution-packages)を参照。
 
-As your users will not get the locked versions, keep the lock file up to
-date and also run CI jobs with `composer update` (and `composer update
---prefer-lowest`)  to catch breakage from new releases or too low lower
-bounds. As these jobs install unlocked versions, consider configuring a
-[cooldown](06-config.md#cooldown), do not give them access to secrets or
-write permissions (e.g. to your repository), and do not run `composer
-update` in any build or release steps.
+利用者が固定された版を得ることはないので、固定ファイルを最新にし続け、また`composer update`（そして`composer update
+--prefer-lowest`）つきでCIジョブを走らせて、新しいリリースから壊れるかどうかや、低すぎる下界条件を捕捉すること。
+これらのジョブは固定されない版をインストールするので、[冷却期間](06-config.md#cooldown)を構成することを検討され、機密情報や（例えばリポジトリへの）書き込み許可へのアクセスを与えず、構築やリリースのどの工程でも`composer
+update`を走らせないこと。
 
 ## VCSに公開する
 
@@ -174,12 +169,10 @@ git archive branchName --format zip -o file.zip
 
 ## セキュリティ勧告
 
-When a vulnerability exists in a library you manage, you can fix the
-vulnerability and publish a new release. Users watching your repository may
-see the release, but most will not know they need to update to fix the
-underlying vulnerability.
+脆弱性がご自身で管理するライブラリに存在するとき、その脆弱性を直して新しいリリースを公開できます。
+リポジトリを見ている利用者はリリースに気づくかもしれませんが、ほとんどの人は、その潜んでいる脆弱性を直すために更新する必要があることを知らないでしょう。
 
-### How users get notified about advisories
+### 勧告についてどう利用者は通知を受けるか
 
 Composer retrieves security advisories for all dependencies from the
 configured repositories, which for most packages means the [packagist.org
@@ -197,7 +190,7 @@ Packagist aggregates security advisories from multiple sources:
 
 It doesn't retrieve published advisories from your repository itself.
 
-### Creating and publishing an advisory on GitHub
+### GitHubでの勧告の作成と公開
 
 If you are using GitHub to host the code for your library, you can [create a
 security
@@ -208,7 +201,7 @@ This will result in a unique url and GHSA-ID that can be used to reference
 this advisory. Please note it does NOT mean that users of your library will
 immediately get notified.
 
-### How GitHub Security Advisories are picked up
+### GitHubセキュリティ勧告がどう拾われるか
 
 Once you have [created and
 published](#creating-and-publishing-an-advisory-on-github)  a security
@@ -225,7 +218,7 @@ The `github/advisory-database` repository also includes advisories from the
 also add your advisory to that repository to make sure it is visible to
 users as soon as possible.
 
-### Registering an advisory with FriendsOfPHP
+### FriendsOfPHPで勧告を登録
 
 To add an advisory to the `friendsofphp/security-advisories`
 [repository](https://github.com/FriendsOfPHP/security-advisories), open a
@@ -235,13 +228,13 @@ merged, packagist.org syncs the new advisory shortly after.
 This will also eventually result in the advisory ending up in the
 `github/advisory-database` repository if it's not in there already.
 
-### Verifying advisory discoverability on packagist.org
+### packagist.orgでの勧告の発見可能性を検証
 
 You can see if a security advisory is already known to Packagist.org by
 searching for the PKSA, CVE or GHSA IDs in the [Security Advisories
 search](https://packagist.org/security-advisories/).
 
-### Why is GitHub's Dependabot not notifying users of my library's advisory?
+### どうしてGitHubのDependabotがライブラリの勧告の利用者に通知しないのですか？
 
 Dependabot currently only uses the `github/advisory-database` repository as
 a source of advisories. If your published advisory is not in there, it won't
