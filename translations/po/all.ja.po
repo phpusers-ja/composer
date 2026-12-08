@@ -19,7 +19,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
-"POT-Creation-Date: 2026-11-28 00:34+0900\n"
+"POT-Creation-Date: 2026-12-09 01:25+0900\n"
 "PO-Revision-Date: 2026-11-28 00:41+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
@@ -10223,7 +10223,7 @@ msgstr ""
 "を理解する必要があります。"
 
 #. type: Title ###
-#: ../doc/05-repositories.md:11 ../doc/05-repositories.md:871
+#: ../doc/05-repositories.md:11 ../doc/05-repositories.md:881
 #, no-wrap
 msgid "Package"
 msgstr "パッケージ"
@@ -11724,17 +11724,19 @@ msgid "Restricting the loaded branches"
 msgstr ""
 
 #. type: Plain text
-#: ../doc/05-repositories.md:642
+#: ../doc/05-repositories.md:644
 msgid ""
 "Repositories with a large number of branches can be slow to load, as the "
 "`composer.json` of every branch has to be read. You can restrict which "
 "branches are loaded with the `only-branches` key, which takes a list of "
 "branch names that may contain `*` wildcards. The default branch is always "
-"loaded, so an empty list loads only the default branch."
+"loaded, so an empty list loads only the default branch. Branches the root "
+"package requires (e.g. `dev-feature-x` in `require`) are loaded as well, "
+"even if they do not match `only-branches`."
 msgstr ""
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:643
+#: ../doc/05-repositories.md:645
 #, no-wrap
 msgid ""
 "{\n"
@@ -11758,16 +11760,18 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:659
+#: ../doc/05-repositories.md:662
 msgid ""
 "The `exclude-branches` key does the opposite and skips the branches matching "
 "its patterns, which lets you leave out bot-managed or otherwise short-lived "
 "branches. Both keys can be combined, in which case a branch is loaded only "
-"if it matches `only-branches` and does not match `exclude-branches`."
+"if it matches `only-branches` and does not match `exclude-branches`. "
+"Branches matching `exclude-branches` are skipped even if the root package "
+"requires them."
 msgstr ""
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:660
+#: ../doc/05-repositories.md:663
 #, no-wrap
 msgid ""
 "{\n"
@@ -11791,7 +11795,7 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:675
+#: ../doc/05-repositories.md:678
 msgid ""
 "Patterns are matched case-sensitively against the branch names as they "
 "appear in the repository (e.g. `7.4`, not `7.4.x-dev`). Tags are not "
@@ -11799,7 +11803,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../doc/05-repositories.md:680
+#: ../doc/05-repositories.md:683
 #, no-wrap
 msgid ""
 "> **Note:** For Mercurial and Perforce repositories the default branch is not\n"
@@ -11809,19 +11813,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: ../doc/05-repositories.md:681
+#: ../doc/05-repositories.md:684
 #, no-wrap
 msgid "Bitbucket Driver Configuration"
 msgstr "Bitbucketドライバ設定"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:684
+#: ../doc/05-repositories.md:687
 #, no-wrap
 msgid "> **Note that the repository endpoint for Bitbucket needs to be https rather than git.**\n"
 msgstr "> **Bitbucketのリポジトリのエンドポイントはgitではなくhttpsになっている必要がある点に注意してください。**\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:687
+#: ../doc/05-repositories.md:690
 msgid ""
 "After setting up your bitbucket repository, you will also need to [set up "
 "authentication](articles/authentication-for-private-packages.md#bitbucket-"
@@ -11831,13 +11835,13 @@ msgstr ""
 "private-packages.md#bitbucket-oauth)もする必要があるでしょう。"
 
 #. type: Title ####
-#: ../doc/05-repositories.md:688
+#: ../doc/05-repositories.md:691
 #, no-wrap
 msgid "Subversion Options"
 msgstr "Subversionのオプション"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:695
+#: ../doc/05-repositories.md:698
 msgid ""
 "Since Subversion has no native concept of branches and tags, Composer "
 "assumes by default that code is located in `$url/trunk`, `$url/branches` and "
@@ -11851,7 +11855,7 @@ msgstr ""
 "たとえば、大文字の名前を使用した場合、次のようにリポジトリを構成できます。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:696
+#: ../doc/05-repositories.md:699
 #, no-wrap
 msgid ""
 "{\n"
@@ -11879,7 +11883,7 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:712
+#: ../doc/05-repositories.md:715
 msgid ""
 "If you have no branches or tags directory you can disable them entirely by "
 "setting the `branches-path` or `tags-path` to `false`."
@@ -11888,7 +11892,7 @@ msgstr ""
 "`tags-path`を`false`に設定することで完全に無効にできます。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:717
+#: ../doc/05-repositories.md:720
 msgid ""
 "If the package is in a subdirectory, e.g. `/trunk/foo/bar/composer.json` and "
 "`/tags/1.0/foo/bar/composer.json`, then you can make Composer access it by "
@@ -11901,7 +11905,7 @@ msgstr ""
 "この例では`\"package-path\": \"foo/bar/\"`となるでしょう。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:720
+#: ../doc/05-repositories.md:723
 msgid ""
 "If you have a private Subversion repository you can save credentials in the "
 "http-basic section of your config (See [Config](06-config.md#http-basic)):"
@@ -11910,7 +11914,7 @@ msgstr ""
 "ます（[構成](06-config.md#http-basic)を参照）。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:721
+#: ../doc/05-repositories.md:724
 #, no-wrap
 msgid ""
 "{\n"
@@ -11932,7 +11936,7 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:736
+#: ../doc/05-repositories.md:739
 msgid ""
 "If your Subversion client is configured to store credentials by default "
 "these credentials will be saved for the current user and existing saved "
@@ -11947,7 +11951,7 @@ msgstr ""
 "オプションを設定します。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:737
+#: ../doc/05-repositories.md:740
 #, no-wrap
 msgid ""
 "{\n"
@@ -11971,13 +11975,13 @@ msgstr ""
 "}\n"
 
 #. type: Title ###
-#: ../doc/05-repositories.md:749
+#: ../doc/05-repositories.md:752
 #, no-wrap
 msgid "Path"
 msgstr "パス"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:754
+#: ../doc/05-repositories.md:757
 msgid ""
 "The `path` repository allows you to depend on a local directory, either "
 "absolute or relative. This can be especially useful when dealing with "
@@ -11988,14 +11992,14 @@ msgstr ""
 "これが特に有用なことがあるのは、モノシリックリポジトリを扱うときです。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:756
+#: ../doc/05-repositories.md:759
 msgid ""
 "For instance, if you have the following directory structure in your "
 "repository:"
 msgstr "例えばリポジトリが以下のディレクトリ構造になっているとします。"
 
 #. type: Fenced code block (text)
-#: ../doc/05-repositories.md:756
+#: ../doc/05-repositories.md:759
 #, no-wrap
 msgid ""
 "...\n"
@@ -12017,7 +12021,7 @@ msgstr ""
 "...\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:769
+#: ../doc/05-repositories.md:772
 msgid ""
 "Then, to add the package `my/package` as a dependency, in your `apps/my-app/"
 "composer.json` file, you can use the following configuration:"
@@ -12026,7 +12030,7 @@ msgstr ""
 "package`を加えるには、以下の構成が使えます。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:770
+#: ../doc/05-repositories.md:773
 #, no-wrap
 msgid ""
 "{\n"
@@ -12054,7 +12058,7 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:788
+#: ../doc/05-repositories.md:791
 msgid ""
 "If the package is a local VCS repository, the version may be inferred by the "
 "branch or tag that is currently checked out. Otherwise, the version should "
@@ -12068,7 +12072,7 @@ msgstr ""
 "これらの方法でバージョンが解決できない場合は、`dev-master`と見なされます。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:792
+#: ../doc/05-repositories.md:795
 msgid ""
 "When the version cannot be inferred from the local VCS repository, or when "
 "you want to override the version, you can use the `versions` option when "
@@ -12078,7 +12082,7 @@ msgstr ""
 "ンを上書きしたい場合は、リポジトリの宣言時に`versions`オプションが使えます。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:793
+#: ../doc/05-repositories.md:796
 #, no-wrap
 msgid ""
 "{\n"
@@ -12110,7 +12114,7 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:813
+#: ../doc/05-repositories.md:816
 msgid ""
 "The local package will be symlinked if possible, in which case the output in "
 "the console will read `Symlinking from ../../packages/my-package`. If "
@@ -12123,7 +12127,7 @@ msgstr ""
 "その場合端末の出力は`Mirrored from ../../packages/my-package`となります。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:818
+#: ../doc/05-repositories.md:821
 msgid ""
 "Instead of default fallback strategy you can force to use symlink with "
 "`\"symlink\": true` or mirroring with `\"symlink\": false` option. Forcing "
@@ -12137,7 +12141,7 @@ msgstr ""
 "り生成したりする際に便利なことがあります。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:822
+#: ../doc/05-repositories.md:825
 #, no-wrap
 msgid ""
 "> **Note:** On Windows, directory symlinks are implemented using NTFS junctions\n"
@@ -12148,7 +12152,7 @@ msgstr ""
 "> Windows 7より前のバージョンまたは`proc_open`が無効にされている場合は常にミラーリングが使用されます。\n"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:823
+#: ../doc/05-repositories.md:826
 #, no-wrap
 msgid ""
 "{\n"
@@ -12176,7 +12180,18 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:842
+#: ../doc/05-repositories.md:846
+msgid ""
+"If the package is installed to the directory the repository points to, for "
+"example through a [custom installer path](faqs/how-do-i-install-a-package-to-"
+"a-custom-path-for-my-framework.md), it is neither symlinked nor copied, and "
+"the console will read `Source already present`. Removing the package leaves "
+"the directory in place.  This allows a package to be developed where it is "
+"installed."
+msgstr ""
+
+#. type: Plain text
+#: ../doc/05-repositories.md:852
 #, no-wrap
 msgid ""
 "Leading tildes are expanded to the current user's home folder, and environment\n"
@@ -12190,7 +12205,7 @@ msgstr ""
 "`$HOME/git/mypackage`としたり`%USERPROFILE%/git/mypackage`としても同じことです。\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:845
+#: ../doc/05-repositories.md:855
 #, no-wrap
 msgid ""
 "> **Note:** Repository paths can also contain wildcards like `*` and `?`.\n"
@@ -12200,7 +12215,7 @@ msgstr ""
 "> 詳細については[PHPのglob関数](https://php.net/glob)を参照してください。\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:848
+#: ../doc/05-repositories.md:858
 msgid ""
 "You can configure the way the package's dist reference (which appears in the "
 "composer.lock file) is built."
@@ -12209,7 +12224,7 @@ msgstr ""
 "成できます。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:856
+#: ../doc/05-repositories.md:866
 #, no-wrap
 msgid ""
 "The following modes exist:\n"
@@ -12228,7 +12243,7 @@ msgstr ""
 "  ただしパッケージフォルダがgitリポジトリを含んでいる場合、代わりにHEADコミットのハッシュが参照として使われます。\n"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:857
+#: ../doc/05-repositories.md:867
 #, no-wrap
 msgid ""
 "{\n"
@@ -12256,7 +12271,7 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:876
+#: ../doc/05-repositories.md:886
 msgid ""
 "If you want to use a project that does not support Composer through any of "
 "the means above, you still can define the package yourself by using a "
@@ -12266,7 +12281,7 @@ msgstr ""
 "`package`リポジトリを使って自分でパッケージを定義できます。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:881
+#: ../doc/05-repositories.md:891
 msgid ""
 "Basically, you define the same information that is included in the "
 "`composer` repository's `packages.json`, but only for a single package. "
@@ -12279,12 +12294,12 @@ msgstr ""
 "`source`の何れかです。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:883
+#: ../doc/05-repositories.md:893
 msgid "Here is an example for the smarty template engine:"
 msgstr "以下は雛形エンジンのsmartyの例です。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:884
+#: ../doc/05-repositories.md:894
 #, no-wrap
 msgid ""
 "{\n"
@@ -12342,14 +12357,14 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:914
+#: ../doc/05-repositories.md:924
 msgid ""
 "Typically, you would leave the source part off, as you don't really need it."
 msgstr ""
 "source部分は放置しておくのが普通です。本当に必要なことはまずないからです。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:917
+#: ../doc/05-repositories.md:927
 msgid ""
 "If a source key is included, the reference field should be a reference to "
 "the version that will be installed.  Where the type field is `git`, this "
@@ -12361,7 +12376,7 @@ msgstr ""
 "ります。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:920
+#: ../doc/05-repositories.md:930
 #, no-wrap
 msgid ""
 "> **Note**: It is not recommended to use a git branch name for the reference field. While this is valid since it is supported by `git checkout`,\n"
@@ -12372,7 +12387,7 @@ msgstr ""
 "> `git checkout`に対応しているため妥当ではあるのですが、ブランチ名は可変なので固定できないのです。\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:922
+#: ../doc/05-repositories.md:932
 msgid ""
 "Where the type field is `svn`, the reference field should contain the "
 "reference that gets appended to the URL when running `svn co`."
@@ -12381,7 +12396,7 @@ msgstr ""
 "に付ける参照が含まれます。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:930
+#: ../doc/05-repositories.md:940
 #, no-wrap
 msgid ""
 "> **Note**: This repository type has a few limitations and should be avoided\n"
@@ -12400,7 +12415,7 @@ msgstr ""
 ">   そのため、参照として`master`を使う場合、強制的に更新するためにパッケージを削除し、不安定な固定ファイルに対処しなければならなくなるでしょう。\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:932
+#: ../doc/05-repositories.md:942
 msgid ""
 "The `\"package\"` key in a `package` repository may be set to an array to "
 "define multiple versions of a package:"
@@ -12409,7 +12424,7 @@ msgstr ""
 "する配列を設定できます。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:933
+#: ../doc/05-repositories.md:943
 #, no-wrap
 msgid ""
 "{\n"
@@ -12453,13 +12468,13 @@ msgstr ""
 "}\n"
 
 #. type: Title ###
-#: ../doc/05-repositories.md:955
+#: ../doc/05-repositories.md:965
 #, no-wrap
 msgid "Artifact"
 msgstr "アーティファクト"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:963
+#: ../doc/05-repositories.md:973
 msgid ""
 "There are some cases, when there is no ability to have one of the previously "
 "mentioned repository types online, even the VCS one. A typical example could "
@@ -12477,7 +12492,7 @@ msgstr ""
 "す。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:964
+#: ../doc/05-repositories.md:974
 #, no-wrap
 msgid ""
 "{\n"
@@ -12509,20 +12524,20 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:981
+#: ../doc/05-repositories.md:991
 msgid "Each zip artifact is a ZIP archive with `composer.json` in root folder:"
 msgstr ""
 "それぞれのzipアーティファクトとは、根幹のフォルダにある`composer.json`がある"
 "ZIPアーカイブです。"
 
 #. type: Fenced code block (shell)
-#: ../doc/05-repositories.md:982
+#: ../doc/05-repositories.md:992
 #, no-wrap
 msgid "unzip -l acme-corp-parser-10.3.5.zip\n"
 msgstr "unzip -l acme-corp-parser-10.3.5.zip\n"
 
 #. type: Fenced code block (text)
-#: ../doc/05-repositories.md:985
+#: ../doc/05-repositories.md:995
 #, no-wrap
 msgid ""
 "composer.json\n"
@@ -12532,7 +12547,7 @@ msgstr ""
 "...\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:994
+#: ../doc/05-repositories.md:1004
 msgid ""
 "If there are two archives with different versions of a package, they are "
 "both imported. When an archive with a newer version is added in the artifact "
@@ -12546,13 +12561,13 @@ msgstr ""
 "されます。"
 
 #. type: Title ##
-#: ../doc/05-repositories.md:995
+#: ../doc/05-repositories.md:1005
 #, no-wrap
 msgid "Hosting your own"
 msgstr "自分でホスティングする"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:999
+#: ../doc/05-repositories.md:1009
 msgid ""
 "While you will probably want to put your packages on packagist most of the "
 "time, there are some use cases for hosting your own repository."
@@ -12561,7 +12576,7 @@ msgstr ""
 "ジトリをホスティングすることによる用途もあります。"
 
 #. type: Bullet: '* '
-#: ../doc/05-repositories.md:1002
+#: ../doc/05-repositories.md:1012
 msgid ""
 "**Private company packages:** If you are part of a company that uses "
 "Composer for their packages internally, you might want to keep those "
@@ -12572,7 +12587,7 @@ msgstr ""
 "パッケージを私有としておきたいかもしれません。"
 
 #. type: Bullet: '* '
-#: ../doc/05-repositories.md:1007
+#: ../doc/05-repositories.md:1017
 msgid ""
 "**Separate ecosystem:** If you have a project which has its own ecosystem, "
 "and the packages aren't really reusable by the greater PHP community, you "
@@ -12586,7 +12601,7 @@ msgstr ""
 "一例はWordPressプラグインです。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1010
+#: ../doc/05-repositories.md:1020
 msgid ""
 "For hosting your own packages, a native `composer` type of repository is "
 "recommended, which provides the best performance."
@@ -12596,18 +12611,18 @@ msgstr ""
 "一番の効率性が齎されるからです。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1012
+#: ../doc/05-repositories.md:1022
 msgid "There are a few tools that can help you create a `composer` repository."
 msgstr "`composer`リポジトリを作る上で、手助けになるツールはいくつかあります。"
 
 #. type: Title ###
-#: ../doc/05-repositories.md:1013
+#: ../doc/05-repositories.md:1023
 #, no-wrap
 msgid "Private Packagist"
 msgstr "私有Packagist"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1018
+#: ../doc/05-repositories.md:1028
 msgid ""
 "[Private Packagist](https://packagist.com/?"
 "utm_source=getcomposer.org&utm_medium=docs&utm_campaign=repositories) is a "
@@ -12621,7 +12636,7 @@ msgstr ""
 "ラーリングも提供します。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1020
+#: ../doc/05-repositories.md:1030
 msgid ""
 "Check out [Packagist.com](https://packagist.com/?"
 "utm_source=getcomposer.org&utm_medium=docs&utm_campaign=repositoriesmore) "
@@ -12632,13 +12647,13 @@ msgstr ""
 "確認ください。"
 
 #. type: Title ###
-#: ../doc/05-repositories.md:1021
+#: ../doc/05-repositories.md:1031
 #, no-wrap
 msgid "Satis"
 msgstr "Satis"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1025
+#: ../doc/05-repositories.md:1035
 msgid ""
 "Satis is a static `composer` repository generator. It is a bit like an "
 "ultra- lightweight, static file-based version of packagist."
@@ -12648,7 +12663,7 @@ msgstr ""
 "す。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1029
+#: ../doc/05-repositories.md:1039
 msgid ""
 "You give it a `composer.json` containing repositories, typically VCS and "
 "package repository definitions. It will fetch all the packages that are "
@@ -12660,7 +12675,7 @@ msgstr ""
 "が`composer`リポジトリになります。"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1032
+#: ../doc/05-repositories.md:1042
 msgid ""
 "Check the [Satis documentation](https://composer.github.io/satis/) for more "
 "information."
@@ -12668,13 +12683,13 @@ msgstr ""
 "詳細は[Satisの文書](https://composer.github.io/satis/)をご確認ください。"
 
 #. type: Title ##
-#: ../doc/05-repositories.md:1033
+#: ../doc/05-repositories.md:1043
 #, no-wrap
 msgid "Disabling Packagist.org"
 msgstr "Packagist.orgを無効にする"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1037
+#: ../doc/05-repositories.md:1047
 msgid ""
 "You can disable the default Packagist.org repository by adding this to your "
 "`composer.json`:"
@@ -12683,7 +12698,7 @@ msgstr ""
 "す。"
 
 #. type: Fenced code block (json)
-#: ../doc/05-repositories.md:1038
+#: ../doc/05-repositories.md:1048
 #, no-wrap
 msgid ""
 "{\n"
@@ -12703,19 +12718,19 @@ msgstr ""
 "}\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1049
+#: ../doc/05-repositories.md:1059
 msgid "You can disable Packagist.org globally by using the global config flag:"
 msgstr ""
 "大域的な構成フラグを使うことで、大域的にPackagist.orgを無効にできます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/05-repositories.md:1050
+#: ../doc/05-repositories.md:1060
 #, no-wrap
 msgid "php composer.phar config -g repo.packagist.org false\n"
 msgstr "php composer.phar config -g repo.packagist.org false\n"
 
 #. type: Plain text
-#: ../doc/05-repositories.md:1054
+#: ../doc/05-repositories.md:1064
 msgid "&larr; [Schema](04-schema.md)  | [Config](06-config.md) &rarr;"
 msgstr "&larr; [スキーマ](04-schema.md)  | [設定](06-config.md) &rarr;"
 
