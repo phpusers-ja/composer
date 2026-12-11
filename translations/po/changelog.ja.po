@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
 "POT-Creation-Date: 2026-12-11 09:05+0900\n"
-"PO-Revision-Date: 2026-12-11 09:05+0900\n"
+"PO-Revision-Date: 2026-12-11 09:17+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
 "Language: ja\n"
@@ -30,6 +30,11 @@ msgid ""
 "project autoloader was loaded to register composer.json scripts as commands "
 "(GHSA-9hpw-685q-356f)"
 msgstr ""
+"セキュリティ：Composerを信頼されていないプロジェクトディレクトリで`--no-"
+"plugins`と`--no-scripts`つきで走らせているときに、プロジェクトのコードが読み"
+"込まれていた点を修正。\n"
+"これは、composer.jsonスクリプトをコマンドとして登録するために、プロジェクトの"
+"自動読み込み器が読み込まれていたためです (GHSA-9hpw-685q-356f)"
 
 #. type: Bullet: '  * '
 #: ../CHANGELOG.md:42
@@ -322,6 +327,9 @@ msgid ""
 "directory whose `composer.json` and vendor directory were prepared by an "
 "attacker, a bypass of the CVE-2024-24821 fix (GHSA-374h-4mh9-7rpm)"
 msgstr ""
+"セキュリティ：`composer.json`とベンダディレクトリが攻撃者により用意されている"
+"ディレクトリでComposerを走らせているときの、任意コード実行を修正。\n"
+"CVE-2024-24821の修正が迂回されていました (GHSA-374h-4mh9-7rpm)"
 
 #. type: Bullet: '  * '
 #: ../CHANGELOG.md:54
@@ -398,6 +406,9 @@ msgid ""
 "`prevent_url_access_callable` transport option being loaded from "
 "`composer.lock` / `vendor/composer/installed.json` (GHSA-jhfp-4ppm-crmm)"
 msgstr ""
+"セキュリティ：`composer.lock` / `vendor/composer/installed.json`から読み込ま"
+"れた`prevent_url_access_callable`の転送オプションを介しての、任意コマンド実行"
+"を修正 (GHSA-jhfp-4ppm-crmm)"
 
 #. type: Bullet: '  * '
 #: ../CHANGELOG.md:75
@@ -546,6 +557,9 @@ msgid ""
 "Added a warning when the cache dir is on a Windows drive while running in "
 "WSL, as this makes filesystem operations very slow (#13175)"
 msgstr ""
+"キャッシュディレクトリがWindowsドライブにある一方、WSLで走らせているときの警"
+"告を追加。\n"
+"これによりファイル操作がとても遅くなるためです (#13175)"
 
 #. type: Bullet: '  * '
 #: ../CHANGELOG.md:84
@@ -595,6 +609,9 @@ msgid ""
 "to escape the vendor directory during install and reinstall (GHSA-c968-33g3-"
 "wh7p)"
 msgstr ""
+"セキュリティ：`vendor/composer/installed.json`におけるパッケージ名が、install"
+"とreinstallの最中にベンダディレクトリを抜け出ることができていた点を修正 "
+"(GHSA-c968-33g3-wh7p)"
 
 #. type: Bullet: '  * '
 #: ../CHANGELOG.md:96
@@ -665,6 +682,9 @@ msgid ""
 "2.10 as a temporary measure, dist installs no longer fall back to source "
 "(#13050)"
 msgstr ""
+"後方互換性の破壊：2.10で一時的な措置として加えられた、`source-fallback`構成オ"
+"プションを削除。\n"
+"distインストールはもはやsourceに落ち着くことはありません (#13050)"
 
 #. type: Bullet: '  * '
 #: ../CHANGELOG.md:144

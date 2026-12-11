@@ -1,9 +1,8 @@
 ### [2.11.4] 2026-12-09
 
-  * Security: Fixed project code being loaded when running Composer in an
-    untrusted project directory with `--no-plugins` and `--no-scripts`, as
-    the project autoloader was loaded to register composer.json scripts as
-    commands (GHSA-9hpw-685q-356f)
+  * セキュリティ：Composerを信頼されていないプロジェクトディレクトリで`--no-plugins`と`--no-scripts`つきで走らせているときに、プロジェクトのコードが読み込まれていた点を修正。
+    これは、composer.jsonスクリプトをコマンドとして登録するために、プロジェクトの自動読み込み器が読み込まれていたためです
+    (GHSA-9hpw-685q-356f)
   * Security: Fixed Perforce sources containing files below a symlink being
     able to write outside of the package directory, such sources are now
     refused (#13366)
@@ -97,9 +96,8 @@
 
 ### [2.11.3] 2026-11-24
 
-  * Security: Fixed arbitrary code execution when running Composer in a
-    directory whose `composer.json` and vendor directory were prepared by an
-    attacker, a bypass of the CVE-2024-24821 fix (GHSA-374h-4mh9-7rpm)
+  * セキュリティ：`composer.json`とベンダディレクトリが攻撃者により用意されているディレクトリでComposerを走らせているときの、任意コード実行を修正。
+    CVE-2024-24821の修正が迂回されていました (GHSA-374h-4mh9-7rpm)
   * Security: Fixed package metadata such as descriptions, support links or
     license names being rendered as console markup, which could also make
     `show`, `licenses`, `audit` or even `install`/`update` fail on an
@@ -124,9 +122,9 @@
 
 ### [2.11.2] 2026-11-11
 
-  * Security: Fixed arbitrary command execution via the
-    `prevent_url_access_callable` transport option being loaded from
-    `composer.lock` / `vendor/composer/installed.json` (GHSA-jhfp-4ppm-crmm)
+  * セキュリティ：`composer.lock` /
+    `vendor/composer/installed.json`から読み込まれた`prevent_url_access_callable`の転送オプションを介しての、任意コマンド実行を修正
+    (GHSA-jhfp-4ppm-crmm)
   * Security: Fixed malicious zip archives being able to write files outside
     of the package directory via symlinked entries when extraction falls
     back from `unzip` to `ZipArchive` (GHSA-w6hj-6587-3jh5)
@@ -177,8 +175,8 @@
 
 ### [2.11.1] 2026-10-30
 
-  * Added a warning when the cache dir is on a Windows drive while running
-    in WSL, as this makes filesystem operations very slow (#13175)
+  * キャッシュディレクトリがWindowsドライブにある一方、WSLで走らせているときの警告を追加。
+    これによりファイル操作がとても遅くなるためです (#13175)
   * Fixed GitLab CI job tokens failing to authenticate against the GitLab
     Composer package registry, which requires HTTP Basic auth rather than
     the `JOB-TOKEN` header (#13180)
@@ -194,8 +192,7 @@
 
 ### [2.11.0] 2026-10-29
 
-  * Security: Fixed package names in `vendor/composer/installed.json` being
-    able to escape the vendor directory during install and reinstall
+  * セキュリティ：`vendor/composer/installed.json`におけるパッケージ名が、installとreinstallの最中にベンダディレクトリを抜け出ることができていた点を修正
     (GHSA-c968-33g3-wh7p)
   * Security: Fixed inline repository HTTP headers, such as API tokens,
     being written into `composer.lock` (GHSA-fm2w-xgf2-f9fh)
@@ -215,9 +212,8 @@
 
 ### [2.11.0-RC1] 2026-10-22
 
-  * BC Break: Removed the `source-fallback` config option which was added in
-    2.10 as a temporary measure, dist installs no longer fall back to source
-    (#13050)
+  * 後方互換性の破壊：2.10で一時的な措置として加えられた、`source-fallback`構成オプションを削除。
+    distインストールはもはやsourceに落ち着くことはありません (#13050)
   * Security: Reject TLS connections presenting distrusted intermediate
     certificates (the compromised eMudhra ones) even if the system CA store
     trusts their roots (#13146)
