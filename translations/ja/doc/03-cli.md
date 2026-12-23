@@ -509,6 +509,14 @@ check-platform-reqsコマンドはPHPと拡張のバージョンがインスト�
 updateやinstallとは異なり、このコマンドはconfig.platform設定を無視し、実際のプラットフォームパッケージを検査します。
 そのため要求されているプラットフォーム依存関係があることを確かめられます。
 
+The command returns the following exit codes:
+
+* **0:** All platform requirements are satisfied.
+* **1:** All required platform packages are present, but at least one
+  version constraint is not satisfied.
+* **2:** At least one required platform package is missing, even if other
+  packages also fail version checks.
+
 ### オプション
 
 * **--lock:**
@@ -529,11 +537,17 @@ globalコマンドでは、`install`、`remove`、`require`、`update`のよう�
 php composer.phar global require friendsofphp/php-cs-fixer
 ```
 
-これで`php-cs-fixer`バイナリが大域的に使えるようになりました。大域的な[ベンダーバイナリ](articles/vendor-binaries.md)ディレクトリが`$PATH`環境変数の中にあるようにしてください。インストールした場所は以下のコマンドで得られます。
+To run `php-cs-fixer` directly from any directory, add the global [vendor
+binaries](articles/vendor-binaries.md) directory to your shell's
+`PATH`. Print the absolute path to add:
 
 ```shell
 php composer.phar global config bin-dir --absolute
 ```
+
+Use the path printed by Composer rather than assuming it is
+`COMPOSER_HOME/vendor/bin`: a custom [`bin-dir`](06-config.md#bin-dir)
+setting or [`COMPOSER_BIN_DIR`](#composer-bin-dir) can change it.
 
 後になってバイナリを更新したいと思ったら、global updateを走らせられます。
 

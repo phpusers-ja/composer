@@ -179,7 +179,7 @@ Composerがパッケージを探すときは毎回`%package%`をパッケージ�
 
 ```json
 {
-    "providers-api": "https://packagist.org/providers/%package%.json",
+    "providers-api": "https://packagist.org/providers/%package%.json"
 }
 ```
 

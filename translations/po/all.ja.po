@@ -19,7 +19,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
-"POT-Creation-Date: 2026-12-09 01:25+0900\n"
+"POT-Creation-Date: 2026-12-23 12:35+0900\n"
 "PO-Revision-Date: 2026-12-09 02:06+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
@@ -2698,14 +2698,14 @@ msgstr "php composer.phar init\n"
 #. type: Title ###
 #: ../doc/03-cli.md:62 ../doc/03-cli.md:97 ../doc/03-cli.md:189
 #: ../doc/03-cli.md:284 ../doc/03-cli.md:347 ../doc/03-cli.md:397
-#: ../doc/03-cli.md:427 ../doc/03-cli.md:469 ../doc/03-cli.md:516
-#: ../doc/03-cli.md:583 ../doc/03-cli.md:639 ../doc/03-cli.md:665
-#: ../doc/03-cli.md:681 ../doc/03-cli.md:696 ../doc/03-cli.md:733
-#: ../doc/03-cli.md:769 ../doc/03-cli.md:788 ../doc/03-cli.md:861
-#: ../doc/03-cli.md:901 ../doc/03-cli.md:979 ../doc/03-cli.md:1018
-#: ../doc/03-cli.md:1058 ../doc/03-cli.md:1122 ../doc/03-cli.md:1152
-#: ../doc/03-cli.md:1161 ../doc/03-cli.md:1172 ../doc/03-cli.md:1185
-#: ../doc/03-cli.md:1209 ../doc/03-cli.md:1237
+#: ../doc/03-cli.md:427 ../doc/03-cli.md:475 ../doc/03-cli.md:526
+#: ../doc/03-cli.md:593 ../doc/03-cli.md:649 ../doc/03-cli.md:675
+#: ../doc/03-cli.md:691 ../doc/03-cli.md:706 ../doc/03-cli.md:743
+#: ../doc/03-cli.md:779 ../doc/03-cli.md:798 ../doc/03-cli.md:871
+#: ../doc/03-cli.md:911 ../doc/03-cli.md:989 ../doc/03-cli.md:1028
+#: ../doc/03-cli.md:1068 ../doc/03-cli.md:1132 ../doc/03-cli.md:1162
+#: ../doc/03-cli.md:1171 ../doc/03-cli.md:1182 ../doc/03-cli.md:1195
+#: ../doc/03-cli.md:1219 ../doc/03-cli.md:1247
 #, no-wrap
 msgid "Options"
 msgstr "オプション"
@@ -2826,7 +2826,7 @@ msgstr ""
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:141 ../doc/03-cli.md:250 ../doc/03-cli.md:334
-#: ../doc/03-cli.md:457 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:457 ../doc/03-cli.md:1118
 msgid ""
 "**--prefer-install:** There are two ways of downloading a package: `source` "
 "and `dist`. Composer uses `dist` by default. If you pass `--prefer-"
@@ -2898,7 +2898,7 @@ msgstr "**--no-autoloader:** 自動読み込み器の生成を飛ばします。
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:141 ../doc/03-cli.md:250 ../doc/03-cli.md:334
-#: ../doc/03-cli.md:383 ../doc/03-cli.md:457 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:383 ../doc/03-cli.md:457 ../doc/03-cli.md:1118
 msgid ""
 "**--no-progress:** Removes the progress display that can mess with some "
 "terminals or scripts which don't handle backspace characters."
@@ -2915,7 +2915,7 @@ msgstr "**--audit:** インストールが完了した後に監査を走らせ�
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:141 ../doc/03-cli.md:250 ../doc/03-cli.md:334
-#: ../doc/03-cli.md:383 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:383 ../doc/03-cli.md:1118
 msgid ""
 "**--audit-format:** Audit output format. Must be \"table\", \"plain\", "
 "\"json\", or \"summary\" (default)."
@@ -2926,7 +2926,7 @@ msgstr ""
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:141 ../doc/03-cli.md:250 ../doc/03-cli.md:334
-#: ../doc/03-cli.md:383 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:383 ../doc/03-cli.md:1118
 msgid ""
 "**--no-security-blocking:** DEPRECATED, use `--no-blocking` instead. Allows "
 "installing packages with security advisories, that are abandoned or that are "
@@ -3005,7 +3005,7 @@ msgstr ""
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:141 ../doc/03-cli.md:250 ../doc/03-cli.md:334
-#: ../doc/03-cli.md:383 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:383 ../doc/03-cli.md:1118
 msgid ""
 "**--ignore-platform-reqs:** ignore all platform requirements (`php`, `hhvm`, "
 "`lib-*` and `ext-*`) and force the installation even if the local machine "
@@ -3165,7 +3165,7 @@ msgstr ""
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:250 ../doc/03-cli.md:334 ../doc/03-cli.md:383
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--no-cooldown:** Disables the [cooldown policy](06-config.md#cooldown) "
 "blocking during this command, other policies still apply."
@@ -3405,7 +3405,7 @@ msgstr ""
 "す）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:334 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:334 ../doc/03-cli.md:1118
 msgid ""
 "**--no-blocking:** Disables all policy blocking during this command, "
 "including the cooldown period. Also see [COMPOSER_NO_BLOCKING]"
@@ -3451,8 +3451,8 @@ msgstr ""
 "COMPOSER_WITH_ALL_DEPENDENCIES=1 環境変数でも設定できます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:334 ../doc/03-cli.md:383 ../doc/03-cli.md:659
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:334 ../doc/03-cli.md:383 ../doc/03-cli.md:669
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--ignore-platform-req:** ignore a specific platform requirement(`php`, "
 "`hhvm`, `lib-*` and `ext-*`) and force the installation even if the local "
@@ -3541,7 +3541,7 @@ msgid "**--dev:** Remove packages from `require-dev`."
 msgstr "**--dev:** `require-dev`からパッケージを削除します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:383 ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:383 ../doc/03-cli.md:1118
 msgid ""
 "**--no-audit:** Does not run the audit steps after installation is complete. "
 "Also see [COMPOSER_NO_AUDIT](#composer_no_audit)."
@@ -3750,8 +3750,32 @@ msgstr ""
 "プラットフォームパッケージを検査します。\n"
 "そのため要求されているプラットフォーム依存関係があることを確かめられます。"
 
+#. type: Plain text
+#: ../doc/03-cli.md:470
+msgid "The command returns the following exit codes:"
+msgstr ""
+
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:474
+msgid "**0:** All platform requirements are satisfied."
+msgstr ""
+
+#. type: Bullet: '* '
+#: ../doc/03-cli.md:474
+msgid ""
+"**1:** All required platform packages are present, but at least one version "
+"constraint is not satisfied."
+msgstr ""
+
+#. type: Bullet: '* '
+#: ../doc/03-cli.md:474
+msgid ""
+"**2:** At least one required platform package is missing, even if other "
+"packages also fail version checks."
+msgstr ""
+
+#. type: Bullet: '* '
+#: ../doc/03-cli.md:480
 msgid ""
 "**--lock:** Checks requirements only from the lock file, not from installed "
 "packages."
@@ -3761,24 +3785,24 @@ msgstr ""
 "す。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:474
+#: ../doc/03-cli.md:480
 msgid "**--no-dev:** Disables checking of require-dev packages requirements."
 msgstr "**--no-dev:** require-devのパッケージ要件の検査を無効にします。"
 
 # textとjsonはキーワードのようなので訳しません。
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:474
+#: ../doc/03-cli.md:480
 msgid "**--format (-f):** Format of the output: text (default) or json"
 msgstr "**--format (-f):** 出力の書式です。text（既定）またはjsonです。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:475
+#: ../doc/03-cli.md:481
 #, no-wrap
 msgid "global"
 msgstr "global"
 
 #. type: Plain text
-#: ../doc/03-cli.md:480
+#: ../doc/03-cli.md:486
 msgid ""
 "The global command allows you to run other commands like `install`, "
 "`remove`, `require` or `update` as if you were running them from the "
@@ -3789,7 +3813,7 @@ msgstr ""
 "うに、実行できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:483
+#: ../doc/03-cli.md:489
 msgid ""
 "This is merely a helper to manage a project stored in a central location "
 "that can hold CLI tools or Composer plugins that you want to have available "
@@ -3800,55 +3824,69 @@ msgstr ""
 "す。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:485
+#: ../doc/03-cli.md:491
 msgid "This can be used to install CLI utilities globally. Here is an example:"
 msgstr ""
 "大域的にCLIユーティリティをインストールするのに使えます。\n"
 "以下は一例です。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:486
+#: ../doc/03-cli.md:492
 #, no-wrap
 msgid "php composer.phar global require friendsofphp/php-cs-fixer\n"
 msgstr "php composer.phar global require friendsofphp/php-cs-fixer\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:493
+#: ../doc/03-cli.md:499
+#, fuzzy
+#| msgid ""
+#| "Now the `php-cs-fixer` binary is available globally. Make sure your "
+#| "global [vendor binaries](articles/vendor-binaries.md) directory is in "
+#| "your `$PATH` environment variable, you can get its location with the "
+#| "following command :"
 msgid ""
-"Now the `php-cs-fixer` binary is available globally. Make sure your global "
-"[vendor binaries](articles/vendor-binaries.md) directory is in your `$PATH` "
-"environment variable, you can get its location with the following command :"
+"To run `php-cs-fixer` directly from any directory, add the global [vendor "
+"binaries](articles/vendor-binaries.md) directory to your shell's `PATH`. "
+"Print the absolute path to add:"
 msgstr ""
 "これで`php-cs-fixer`バイナリが大域的に使えるようになりました。大域的な[ベン"
 "ダーバイナリ](articles/vendor-binaries.md)ディレクトリが`$PATH`環境変数の中に"
 "あるようにしてください。インストールした場所は以下のコマンドで得られます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:494
+#: ../doc/03-cli.md:500
 #, no-wrap
 msgid "php composer.phar global config bin-dir --absolute\n"
 msgstr "php composer.phar global config bin-dir --absolute\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:499
+#: ../doc/03-cli.md:507
+msgid ""
+"Use the path printed by Composer rather than assuming it is `COMPOSER_HOME/"
+"vendor/bin`: a custom [`bin-dir`](06-config.md#bin-dir)  setting or "
+"[`COMPOSER_BIN_DIR`](#composer-bin-dir) can change it."
+msgstr ""
+
+#. type: Plain text
+#: ../doc/03-cli.md:509
 msgid "If you wish to update the binary later on you can run a global update:"
 msgstr ""
 "後になってバイナリを更新したいと思ったら、global updateを走らせられます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:500
+#: ../doc/03-cli.md:510
 #, no-wrap
 msgid "php composer.phar global update\n"
 msgstr "php composer.phar global update\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:504
+#: ../doc/03-cli.md:514
 #, no-wrap
 msgid "search"
 msgstr "search"
 
 #. type: Plain text
-#: ../doc/03-cli.md:509
+#: ../doc/03-cli.md:519
 msgid ""
 "The search command allows you to search through the current project's "
 "package repositories. Usually this will be packagist. You pass it the terms "
@@ -3860,24 +3898,24 @@ msgstr ""
 "検索したい用語を渡せます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:510
+#: ../doc/03-cli.md:520
 #, no-wrap
 msgid "php composer.phar search monolog\n"
 msgstr "php composer.phar search monolog\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:515
+#: ../doc/03-cli.md:525
 msgid ""
 "You can also search for more than one term by passing multiple arguments."
 msgstr "複数の引数を渡すことで1つ以上の用語を探すこともできます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:527
+#: ../doc/03-cli.md:537
 msgid "**--only-name (-N):** Search only in package names."
 msgstr "**--only-name (-N):** パッケージの名前のみから検索します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:527
+#: ../doc/03-cli.md:537
 msgid ""
 "**--only-vendor (-O):** Search only for vendor / organization names, returns "
 "only \"vendor\" as a result."
@@ -3887,13 +3925,13 @@ msgstr ""
 "結果として「ベンダー」のみが返ります。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:527
+#: ../doc/03-cli.md:537
 msgid "**--type (-t):** Search for a specific package type."
 msgstr "**--type (-t):** 特定のパッケージの種類から探します。"
 
 # textとjsonはキーワードのようなので訳しません。
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:527
+#: ../doc/03-cli.md:537
 msgid ""
 "**--format (-f):** Lets you pick between text (default) or json output "
 "format.  Note that in the json, only the name and description keys are "
@@ -3909,54 +3947,54 @@ msgstr ""
 "かったりします。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:528
+#: ../doc/03-cli.md:538
 #, no-wrap
 msgid "show / info"
 msgstr "show / info"
 
 #. type: Plain text
-#: ../doc/03-cli.md:531
+#: ../doc/03-cli.md:541
 msgid "To list all of the available packages, you can use the `show` command."
 msgstr "使えるパッケージの全てを一覧にするには`show`コマンドが使えます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:532
+#: ../doc/03-cli.md:542
 #, no-wrap
 msgid "php composer.phar show\n"
 msgstr "php composer.phar show\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:537
+#: ../doc/03-cli.md:547
 msgid "To filter the list you can pass a package mask using wildcards."
 msgstr "一覧を絞り込むには、ワイルドカードを使ってパッケージマスクを渡せます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:538
+#: ../doc/03-cli.md:548
 #, no-wrap
 msgid "php composer.phar show \"monolog/*\"\n"
 msgstr "php composer.phar show \"monolog/*\"\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:541
+#: ../doc/03-cli.md:551
 #, no-wrap
 msgid "monolog/monolog 2.4.0 Sends your logs to files, sockets, inboxes, databases and various web services\n"
 msgstr "monolog/monolog 2.4.0 Sends your logs to files, sockets, inboxes, databases and various web services\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:547
+#: ../doc/03-cli.md:557
 msgid ""
 "If you want to see the details of a certain package, you can pass the "
 "package name."
 msgstr "何かのパッケージの詳細を見たければ、パッケージ名を渡すことができます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:548
+#: ../doc/03-cli.md:558
 #, no-wrap
 msgid "php composer.phar show monolog/monolog\n"
 msgstr "php composer.phar show monolog/monolog\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:551
+#: ../doc/03-cli.md:561
 #, no-wrap
 msgid ""
 "name     : monolog/monolog\n"
@@ -4006,7 +4044,7 @@ msgstr ""
 "psr/log ~1.0\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:578
+#: ../doc/03-cli.md:588
 msgid ""
 "You can even pass the package version, which will tell you the details of "
 "that specific version."
@@ -4015,20 +4053,20 @@ msgstr ""
 "こうすると特定のバージョンでの詳細が分かります。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:579
+#: ../doc/03-cli.md:589
 #, no-wrap
 msgid "php composer.phar show monolog/monolog 1.0.2\n"
 msgstr "php composer.phar show monolog/monolog 1.0.2\n"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--all:** List all packages available in all your repositories."
 msgstr ""
 "**--all:**\n"
 "リポジトリで使える全てのパッケージを一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--installed (-i):** List the packages that are installed (this is enabled "
 "by default, and deprecated)."
@@ -4037,41 +4075,41 @@ msgstr ""
 "有効になっており、時代遅れのオプションです）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--locked:** List the locked packages from composer.lock."
 msgstr "**--locked:** composer.lockから固定されたパッケージを一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--platform (-p):** List only platform packages (php & extensions)."
 msgstr ""
 "**--platform (-p):** プラットフォームパッケージ（phpと拡張）のみを一覧にしま"
 "す。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--available (-a):** List available packages only."
 msgstr "**--available (-a):** 利用できるパッケージのみにします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--self (-s):** List the root package info."
 msgstr ""
 "**--self (-s):**\n"
 "根幹パッケージ情報を一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--name-only (-N):** List package names only."
 msgstr "**--name-only (-N):** パッケージ名のみを一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--path (-P):** List package paths."
 msgstr "**--path (-P):** パッケージのパスを一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--tree (-t):** List your dependencies as a tree. If you pass a package "
 "name it will show the dependency tree for that package."
@@ -4080,7 +4118,7 @@ msgstr ""
 "のパッケージの依存関係を示します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--latest (-l):** List all installed packages including their latest "
 "version."
@@ -4089,7 +4127,7 @@ msgstr ""
 "と共に一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--outdated (-o):** Implies --latest, but this lists *only* packages that "
 "have a newer version available."
@@ -4099,7 +4137,7 @@ msgstr ""
 "ます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--ignore:** Ignore specified package(s). Can contain wildcards (`*`). Use "
 "it with the --outdated option if you don't want to be informed about new "
@@ -4112,12 +4150,12 @@ msgstr ""
 "ンと一緒に使ってください。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid "**--no-dev:** Filters dev dependencies from the package list."
 msgstr "**--no-dev:** パッケージ一覧から開発用の依存関係を除外します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--major-only (-M):** Use with --latest or --outdated. Only shows packages "
 "that have major SemVer-compatible updates."
@@ -4128,7 +4166,7 @@ msgstr ""
 "す。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--minor-only (-m):** Use with --latest or --outdated. Only shows packages "
 "that have minor SemVer-compatible updates."
@@ -4139,7 +4177,7 @@ msgstr ""
 "す。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--patch-only:** Use with --latest or --outdated. Only shows packages that "
 "have patch-level SemVer-compatible updates."
@@ -4150,7 +4188,7 @@ msgstr ""
 "れます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--sort-by-age (-A):** Displays the installed version's age, and sorts "
 "packages oldest first. Use with the --latest or --outdated option."
@@ -4161,7 +4199,7 @@ msgstr ""
 "--latestないし--outdatedオプションと一緒に使ってください。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--cooldown-period:** Overrides the configured [policy.cooldown.period](06-"
 "config.md#period) while looking up latest versions, even when the policy is "
@@ -4175,14 +4213,14 @@ msgstr ""
 "--latestか--outdatedのオプションと使うこと。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613 ../doc/03-cli.md:659
+#: ../doc/03-cli.md:623 ../doc/03-cli.md:669
 msgid ""
 "**--direct (-D):** Restricts the list of packages to your direct "
 "dependencies."
 msgstr "**--direct (-D):** パッケージの一覧を直接的な依存関係に限定します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--strict:** Return a non-zero exit code when there are outdated packages."
 msgstr ""
@@ -4190,14 +4228,14 @@ msgstr ""
 
 # textとjsonはキーワードのようなので訳しません。
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613 ../doc/03-cli.md:659 ../doc/03-cli.md:699
+#: ../doc/03-cli.md:623 ../doc/03-cli.md:669 ../doc/03-cli.md:709
 msgid ""
 "**--format (-f):** Lets you pick between text (default) or json output "
 "format."
 msgstr "**--format (-f):** 出力形式としてtext（既定）ないしjsonを選びます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--ignore-platform-reqs:** ignore all platform requirements (`php`, `hhvm`, "
 "`lib-*` and `ext-*`) and force the installation even if the local machine "
@@ -4208,7 +4246,7 @@ msgstr ""
 "も、インストールを強行します。--outdatedオプションと一緒に使ってください。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:613
+#: ../doc/03-cli.md:623
 msgid ""
 "**--ignore-platform-req:** ignore a specific platform requirement(`php`, "
 "`hhvm`, `lib-*` and `ext-*`) and force the installation even if the local "
@@ -4222,13 +4260,13 @@ msgstr ""
 "--outdatedオプションと一緒に使ってください。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:614
+#: ../doc/03-cli.md:624
 #, no-wrap
 msgid "outdated"
 msgstr "outdated"
 
 #. type: Plain text
-#: ../doc/03-cli.md:619
+#: ../doc/03-cli.md:629
 msgid ""
 "The `outdated` command shows a list of installed packages that have updates "
 "available, including their current and latest versions. This is basically an "
@@ -4239,17 +4277,17 @@ msgstr ""
 "基本的に`composer show -lo`の別名になっています。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:621
+#: ../doc/03-cli.md:631
 msgid "The color coding is as such:"
 msgstr "色彩コードは以下の通り。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:629
+#: ../doc/03-cli.md:639
 msgid "**green (=)**: Dependency is in the latest version and is up to date."
 msgstr "**green (=)**: 依存関係は最新バージョンであり、最新式です。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:629
+#: ../doc/03-cli.md:639
 msgid ""
 "**yellow (`~`)**: Dependency has a new version available that includes "
 "backwards compatibility breaks according to semver, so upgrade when you can "
@@ -4261,7 +4299,7 @@ msgstr ""
 "そのため更新できそうならしても良いですが、作業が発生する可能性があります。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:629
+#: ../doc/03-cli.md:639
 msgid ""
 "**red (!)**: Dependency has a new version that is semver-compatible and you "
 "should upgrade it."
@@ -4271,7 +4309,7 @@ msgstr ""
 "更新するべきです。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:629
+#: ../doc/03-cli.md:639
 msgid ""
 "**uncolored (c)**: Dependency has a newer version that is still in the "
 "[cooldown period](06-config.md#cooldown)  and cannot be installed yet; the "
@@ -4280,7 +4318,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../doc/03-cli.md:634
+#: ../doc/03-cli.md:644
 msgid ""
 "When a cooldown period is configured, the latest version shown is the newest "
 "one the cooldown policy allows installing, so the output matches what "
@@ -4291,7 +4329,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../doc/03-cli.md:638
+#: ../doc/03-cli.md:648
 msgid ""
 "A dependency whose versions all have platform requirements your platform "
 "cannot satisfy is considered up to date, as there is nothing it can be "
@@ -4300,7 +4338,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--all (-a):** Show all packages, not just outdated (alias for `composer "
 "show --latest`)."
@@ -4309,14 +4347,14 @@ msgstr ""
 "（`composer show --latest`の別名です）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid "**--strict:** Returns non-zero exit code if any package is outdated."
 msgstr ""
 "**--strict:**\n"
 "1つもパッケージが時代遅れでなければ、非ゼロの終了コードを返します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--ignore:** Ignore specified package(s). Can contain wildcards (`*`). Use "
 "it if you don't want to be informed about new versions of some packages"
@@ -4328,7 +4366,7 @@ msgstr ""
 "ださい。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--major-only (-M):** Only shows packages that have major SemVer-compatible "
 "updates."
@@ -4337,7 +4375,7 @@ msgstr ""
 "更新のみ示します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--minor-only (-m):** Only shows packages that have minor SemVer-compatible "
 "updates."
@@ -4346,7 +4384,7 @@ msgstr ""
 "更新のみ示します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--patch-only (-p):** Only shows packages that have patch-level SemVer-"
 "compatible updates."
@@ -4355,7 +4393,7 @@ msgstr ""
 "パッチ水準のセマンティックバージョニング上の互換性を伴う更新のみ示します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--sort-by-age (-A):** Displays the installed version's age, and sorts "
 "packages oldest first."
@@ -4365,7 +4403,7 @@ msgstr ""
 "す。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--cooldown-period:** Overrides the configured [policy.cooldown.period](06-"
 "config.md#period), even when the policy is disabled or not blocking; `0` "
@@ -4373,12 +4411,12 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid "**--no-dev:** Do not show outdated dev dependencies."
 msgstr "**--no-dev:** 時代遅れの開発用依存関係を表示しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--locked:** Shows updates for packages from the lock file, regardless of "
 "what is currently in vendor dir."
@@ -4388,7 +4426,7 @@ msgstr ""
 "現在のベンダーディレクトリの中身は措かれます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:659
+#: ../doc/03-cli.md:669
 msgid ""
 "**--ignore-platform-reqs:** ignore all platform requirements (`php`, `hhvm`, "
 "`lib-*` and `ext-*`) and force the installation even if the local machine "
@@ -4399,13 +4437,13 @@ msgstr ""
 "も、インストールを強行します。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:660
+#: ../doc/03-cli.md:670
 #, no-wrap
 msgid "browse / home"
 msgstr "browse / home"
 
 #. type: Plain text
-#: ../doc/03-cli.md:664
+#: ../doc/03-cli.md:674
 msgid ""
 "The `browse` (aliased to `home`) opens a package's repository URL or "
 "homepage in your browser."
@@ -4414,24 +4452,24 @@ msgstr ""
 "で開きます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:669
+#: ../doc/03-cli.md:679
 msgid "**--homepage (-H):** Open the homepage instead of the repository URL."
 msgstr "**--homepage (-H):** リポジトリではなくホームページのURLを開きます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:669
+#: ../doc/03-cli.md:679
 msgid "**--show (-s):** Only show the homepage or repository URL."
 msgstr ""
 "**--show (-s):** ホームページないしリポジトリのURLを表示するだけにします。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:670
+#: ../doc/03-cli.md:680
 #, no-wrap
 msgid "suggests"
 msgstr "suggests"
 
 #. type: Plain text
-#: ../doc/03-cli.md:675
+#: ../doc/03-cli.md:685
 msgid ""
 "Lists all packages suggested by the currently installed set of packages. You "
 "can optionally pass one or multiple package names in the format of `vendor/"
@@ -4443,7 +4481,7 @@ msgstr ""
 "ケージのみについて提案を出力するように制限できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:678
+#: ../doc/03-cli.md:688
 msgid ""
 "Use the `--by-package` (default) or `--by-suggestion` flags to group the "
 "output by the package offering the suggestions or the suggested packages "
@@ -4454,25 +4492,25 @@ msgstr ""
 "ジによるグループ分けになっています。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:680
+#: ../doc/03-cli.md:690
 msgid "If you only want a list of suggested package names, use `--list`."
 msgstr "提案されたパッケージ名の一覧だけが欲しければ`--list`を使ってください。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:689
+#: ../doc/03-cli.md:699
 msgid "**--by-package:** Groups output by suggesting package (default)."
 msgstr ""
 "**--by-package:** 提案を行ったパッケージによって出力をグループ分けします（既"
 "定）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:689
+#: ../doc/03-cli.md:699
 msgid "**--by-suggestion:** Groups output by suggested package."
 msgstr ""
 "**--by-suggestion:** 提案されたパッケージによって出力をグループ分けします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:689
+#: ../doc/03-cli.md:699
 msgid ""
 "**--all:** Show suggestions from all dependencies, including transitive ones "
 "(by default only direct dependencies' suggestions are shown)."
@@ -4481,23 +4519,23 @@ msgstr ""
 "な依存関係の提案のみが示されます）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:689
+#: ../doc/03-cli.md:699
 msgid "**--list:** Show only list of suggested package names."
 msgstr "**--list:** 提案されたパッケージ名のみを一覧として示します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:689
+#: ../doc/03-cli.md:699
 msgid "**--no-dev:** Excludes suggestions from `require-dev` packages."
 msgstr "**--no-dev:** `require-dev`パッケージからの提案を除外します。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:690
+#: ../doc/03-cli.md:700
 #, no-wrap
 msgid "fund"
 msgstr "fund"
 
 #. type: Plain text
-#: ../doc/03-cli.md:695
+#: ../doc/03-cli.md:705
 msgid ""
 "Discover how to help fund the maintenance of your dependencies. This lists "
 "all funding links from the installed dependencies. Use `--format=json` to "
@@ -4509,13 +4547,13 @@ msgstr ""
 "機械で読むことのできる出力を得るには`--format=json`を使ってください。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:700
+#: ../doc/03-cli.md:710
 #, no-wrap
 msgid "depends / why"
 msgstr "depends / why"
 
 #. type: Plain text
-#: ../doc/03-cli.md:705
+#: ../doc/03-cli.md:715
 msgid ""
 "The `depends` command tells you which other packages depend on a certain "
 "package. As with installation `require-dev` relationships are only "
@@ -4526,13 +4564,13 @@ msgstr ""
 "インストールの際、`require-dev`の関係は根幹パッケージのみ考慮されます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:706
+#: ../doc/03-cli.md:716
 #, no-wrap
 msgid "php composer.phar depends doctrine/lexer\n"
 msgstr "php composer.phar depends doctrine/lexer\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:709
+#: ../doc/03-cli.md:719
 #, no-wrap
 msgid ""
 "doctrine/annotations  1.13.3 requires doctrine/lexer (1.*)\n"
@@ -4542,7 +4580,7 @@ msgstr ""
 "doctrine/common       2.13.3 requires doctrine/lexer (^1.0)\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:716
+#: ../doc/03-cli.md:726
 msgid ""
 "You can optionally specify a version constraint after the package to limit "
 "the search."
@@ -4551,7 +4589,7 @@ msgstr ""
 "ことができます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:719
+#: ../doc/03-cli.md:729
 msgid ""
 "Add the `--tree` or `-t` flag to show a recursive tree of why the package is "
 "depended upon, for example:"
@@ -4560,13 +4598,13 @@ msgstr ""
 "的な木構造が示されます。例えば以下の通りです。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:720
+#: ../doc/03-cli.md:730
 #, no-wrap
 msgid "php composer.phar depends psr/log -t\n"
 msgstr "php composer.phar depends psr/log -t\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:723
+#: ../doc/03-cli.md:733
 #, no-wrap
 msgid ""
 "psr/log 1.1.4 Common interface for logging libraries\n"
@@ -4586,19 +4624,19 @@ msgstr ""
 "└──symfony/console v5.4.11 (conflicts psr/log >=3) (circular dependency aborted here)\n"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:739 ../doc/03-cli.md:775
+#: ../doc/03-cli.md:749 ../doc/03-cli.md:785
 msgid "**--recursive (-r):** Recursively resolves up to the root package."
 msgstr ""
 "**--recursive (-r):**\n"
 "再帰的に根幹パッケージまで木構造を解決します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:739 ../doc/03-cli.md:775
+#: ../doc/03-cli.md:749 ../doc/03-cli.md:785
 msgid "**--tree (-t):** Prints the results as a nested tree, implies -r."
 msgstr "**--tree (-t):** 入れ子の木構造を結果に出力します。-rを暗示します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:739 ../doc/03-cli.md:775
+#: ../doc/03-cli.md:749 ../doc/03-cli.md:785
 msgid ""
 "**--locked:** Read dependency information from `composer.lock` instead of "
 "the installed packages."
@@ -4608,13 +4646,13 @@ msgstr ""
 "読みます。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:740
+#: ../doc/03-cli.md:750
 #, no-wrap
 msgid "prohibits / why-not"
 msgstr "prohibits / why-not"
 
 #. type: Plain text
-#: ../doc/03-cli.md:746
+#: ../doc/03-cli.md:756
 msgid ""
 "The `prohibits` command tells you which packages are blocking a given "
 "package from being installed. Specify a version constraint to verify whether "
@@ -4628,19 +4666,19 @@ msgstr ""
 "以下の例をご覧ください。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:747
+#: ../doc/03-cli.md:757
 #, no-wrap
 msgid "php composer.phar prohibits symfony/symfony 3.1\n"
 msgstr "php composer.phar prohibits symfony/symfony 3.1\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:750
+#: ../doc/03-cli.md:760
 #, no-wrap
 msgid "laravel/framework v5.2.16 requires symfony/var-dumper (2.8.*|3.0.*)\n"
 msgstr "laravel/framework v5.2.16 requires symfony/var-dumper (2.8.*|3.0.*)\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:756
+#: ../doc/03-cli.md:766
 msgid ""
 "Note that you can also specify platform requirements, for example to check "
 "whether you can upgrade your server to PHP 8.0:"
@@ -4649,13 +4687,13 @@ msgstr ""
 "例えばサーバーをPHP 8.0に更新できるかどうかを確認するにはこうします。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:757
+#: ../doc/03-cli.md:767
 #, no-wrap
 msgid "php composer.phar prohibits php 8\n"
 msgstr "php composer.phar prohibits php 8\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:760
+#: ../doc/03-cli.md:770
 #, no-wrap
 msgid ""
 "doctrine/cache        v1.6.0 requires php (~5.5|~7.0)\n"
@@ -4667,7 +4705,7 @@ msgstr ""
 "doctrine/instantiator 1.0.5  requires php (>=5.3,<8.0-DEV)\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:768
+#: ../doc/03-cli.md:778
 msgid ""
 "As with `depends` you can request a recursive lookup, which will list all "
 "packages depending on the packages that cause the conflict."
@@ -4676,13 +4714,13 @@ msgstr ""
 "いるパッケージに依存している全てのパッケージを一覧にします。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:776
+#: ../doc/03-cli.md:786
 #, no-wrap
 msgid "validate"
 msgstr "validate"
 
 #. type: Plain text
-#: ../doc/03-cli.md:780
+#: ../doc/03-cli.md:790
 msgid ""
 "You should always run the `validate` command before you commit your "
 "`composer.json` and `composer.lock` files, and before you tag a release."
@@ -4691,7 +4729,7 @@ msgstr ""
 "前は、常に`validate`コマンドを走らせるべきです。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:783
+#: ../doc/03-cli.md:793
 msgid ""
 "It will check if your `composer.json` is valid. If a `composer.lock` exists, "
 "it will also check if it is up to date with the `composer.json`."
@@ -4700,13 +4738,13 @@ msgstr ""
 "`composer.lock`があるとき、`composer.json`に対して最新かも検査します。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:784
+#: ../doc/03-cli.md:794
 #, no-wrap
 msgid "php composer.phar validate\n"
 msgstr "php composer.phar validate\n"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--no-check-all:** Do not emit a warning if requirements in `composer.json` "
 "use unbound or overly strict version constraints."
@@ -4716,7 +4754,7 @@ msgstr ""
 "であったりする場合について、警告を出しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--no-check-lock:** Do not emit an error if `composer.lock` exists and is "
 "not up to date."
@@ -4725,7 +4763,7 @@ msgstr ""
 "`composer.lock`が存在し、且つ更新されていない場合について、警告を出しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--check-lock** Check if lock file is up to date (even when [config.lock]"
 "(06-config.md#lock) is false)"
@@ -4734,7 +4772,7 @@ msgstr ""
 "固定ファイルが最新か検査します（config.lockが偽の場合も含みます）"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--no-check-publish:** Do not emit an error if `composer.json` is "
 "unsuitable for publishing as a package on Packagist but is otherwise valid."
@@ -4744,7 +4782,7 @@ msgstr ""
 "なっている場合について、エラーを出しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--no-check-version:** Do not emit an error if the version field is present."
 msgstr ""
@@ -4752,7 +4790,7 @@ msgstr ""
 "バージョンフィールドがあるとき、警告を出しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--with-dependencies:** Also validate the composer.json of all installed "
 "dependencies."
@@ -4761,20 +4799,20 @@ msgstr ""
 "composer.jsonを検証します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:797
+#: ../doc/03-cli.md:807
 msgid ""
 "**--strict:** Return a non-zero exit code for warnings as well as errors."
 msgstr ""
 "**--strict:** エラーに加えて警告についても非ゼロの終了コードを返します。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:798
+#: ../doc/03-cli.md:808
 #, no-wrap
 msgid "status"
 msgstr "status"
 
 #. type: Plain text
-#: ../doc/03-cli.md:803
+#: ../doc/03-cli.md:813
 msgid ""
 "If you often need to modify the code of your dependencies and they are "
 "installed from source, the `status` command allows you to check if you have "
@@ -4785,13 +4823,13 @@ msgstr ""
 "認できます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:804
+#: ../doc/03-cli.md:814
 #, no-wrap
 msgid "php composer.phar status\n"
 msgstr "php composer.phar status\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:810
+#: ../doc/03-cli.md:820
 msgid ""
 "With the `--verbose` option you get some more information about what was "
 "changed:"
@@ -4799,13 +4837,13 @@ msgstr ""
 "`--verbose`コマンドで変化したところについてのより詳しい情報を得られます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:811
+#: ../doc/03-cli.md:821
 #, no-wrap
 msgid "php composer.phar status -v\n"
 msgstr "php composer.phar status -v\n"
 
 #. type: Fenced code block (text)
-#: ../doc/03-cli.md:814
+#: ../doc/03-cli.md:824
 #, no-wrap
 msgid ""
 "You have changes in the following dependencies:\n"
@@ -4817,13 +4855,13 @@ msgstr ""
 "    M README.mdown\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:820
+#: ../doc/03-cli.md:830
 #, no-wrap
 msgid "self-update / selfupdate"
 msgstr "self-update / selfupdate"
 
 #. type: Plain text
-#: ../doc/03-cli.md:824
+#: ../doc/03-cli.md:834
 msgid ""
 "To update Composer itself to the latest version, run the `self-update` "
 "command. It will replace your `composer.phar` with the latest version."
@@ -4832,24 +4870,24 @@ msgstr ""
 "`composer.phar`を最新版に置き換えます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:825
+#: ../doc/03-cli.md:835
 #, no-wrap
 msgid "php composer.phar self-update\n"
 msgstr "php composer.phar self-update\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:830
+#: ../doc/03-cli.md:840
 msgid "If you would like to instead update to a specific release specify it:"
 msgstr "そうではなく特定のリリースに更新したければそのように指定してください。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:831
+#: ../doc/03-cli.md:841
 #, no-wrap
 msgid "php composer.phar self-update 2.4.0-RC1\n"
 msgstr "php composer.phar self-update 2.4.0-RC1\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:837
+#: ../doc/03-cli.md:847
 msgid ""
 "If you have installed Composer for your entire system (see [global "
 "installation](00-intro.md#globally)), you may have to run the command with "
@@ -4860,13 +4898,13 @@ msgstr ""
 "しれません。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:838
+#: ../doc/03-cli.md:848
 #, no-wrap
 msgid "sudo -H composer self-update\n"
 msgstr "sudo -H composer self-update\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:844
+#: ../doc/03-cli.md:854
 msgid ""
 "If Composer was not installed as a PHAR, this command is not available.  "
 "(This is sometimes the case when Composer was installed by an operating "
@@ -4877,7 +4915,7 @@ msgstr ""
 "たときはこの場合に当たることがあります）。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:850
+#: ../doc/03-cli.md:860
 msgid ""
 "When updating, Composer warns you if the version you are on or updating to "
 "is end of life, or is an older line nearing end of life that only receives "
@@ -4894,7 +4932,7 @@ msgstr ""
 "より古いリリース系列に釘付けされていることを伝えます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:860
+#: ../doc/03-cli.md:870
 msgid ""
 "Backups created for `--rollback` are stored in the [`data-dir`](06-"
 "config.md#data-dir), and the public keys used to verify downloads are stored "
@@ -4923,12 +4961,12 @@ msgstr ""
 "に走らせているときはそれらへのロールバックで確定するか尋ねます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid "**--rollback (-r):** Rollback to the last version you had installed."
 msgstr "**--rollback (-r):** インストールした直近のバージョンに巻き戻します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid ""
 "**--clean-backups:** Delete old backups during an update. This makes the "
 "current version of Composer the only backup available after the update."
@@ -4937,46 +4975,46 @@ msgstr ""
 "Composerのバージョンのみがバックアップとして残ります。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid "**--no-progress:** Do not output download progress."
 msgstr ""
 "**--no-progress:**\n"
 "ダウンロードの進捗バーを出力しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid "**--update-keys:** Prompt user for a key update."
 msgstr "**--update-keys:** キーの更新を利用者に尋ねます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid "**--stable:** Force an update to the stable channel."
 msgstr "**--stable:** 更新を安定チャンネルに強制します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid "**--preview:** Force an update to the preview channel."
 msgstr "**--preview:** 更新をプレビューチャンネルに強制します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid "**--snapshot:** Force an update to the snapshot channel."
 msgstr "**--snapshot:** 更新をスナップショットチャンネルに強制します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid ""
 "**--1:** Force an update to the stable channel, but only use 1.x versions"
 msgstr "**--1:** 更新を安定チャンネルに強制しますが、1.x版のみを使います。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid ""
 "**--2:** Force an update to the stable channel, but only use 2.x versions"
 msgstr "**--2:** 更新を安定チャンネルに強制しますが、2.x版のみを使います。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:874
+#: ../doc/03-cli.md:884
 msgid ""
 "**--set-channel-only:** Only store the channel as the default one and then "
 "exit"
@@ -4985,13 +5023,13 @@ msgstr ""
 "す。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:875
+#: ../doc/03-cli.md:885
 #, no-wrap
 msgid "config"
 msgstr "config"
 
 #. type: Plain text
-#: ../doc/03-cli.md:879
+#: ../doc/03-cli.md:889
 msgid ""
 "The `config` command allows you to edit Composer config settings and "
 "repositories in either the local `composer.json` file or the global "
@@ -5001,31 +5039,31 @@ msgstr ""
 "`config.json`ファイルにあるComposerの設定やリポジトリを編集できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:881
+#: ../doc/03-cli.md:891
 msgid ""
 "Additionally it lets you edit most properties in the local `composer.json`."
 msgstr "加えてローカルの`composer.json`にある殆どのプロパティを編集できます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:882
+#: ../doc/03-cli.md:892
 #, no-wrap
 msgid "php composer.phar config --list\n"
 msgstr "php composer.phar config --list\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:886 ../doc/03-cli.md:966 ../doc/03-cli.md:1009
+#: ../doc/03-cli.md:896 ../doc/03-cli.md:976 ../doc/03-cli.md:1019
 #: ../doc/faqs/how-to-use-composer-behind-a-proxy.md:15
 #, no-wrap
 msgid "Usage"
 msgstr "使い方"
 
 #. type: Plain text
-#: ../doc/03-cli.md:889
+#: ../doc/03-cli.md:899
 msgid "`config [options] [setting-key] [setting-value1] ... [setting-valueN]`"
 msgstr "`config [options] [setting-key] [setting-value1] ... [setting-valueN]`"
 
 #. type: Plain text
-#: ../doc/03-cli.md:893
+#: ../doc/03-cli.md:903
 msgid ""
 "`setting-key` is a configuration option name and `setting-value1` is a "
 "configuration value.  For settings that can take an array of values (like "
@@ -5036,12 +5074,12 @@ msgstr ""
 "の設定値の引数が可能です。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:895
+#: ../doc/03-cli.md:905
 msgid "You can also edit the values of the following properties:"
 msgstr "プロパティの値を編集することもできます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:898
+#: ../doc/03-cli.md:908
 msgid ""
 "`description`, `homepage`, `keywords`, `license`, `minimum-stability`, "
 "`name`, `prefer-stable`, `type` and `version`."
@@ -5050,13 +5088,13 @@ msgstr ""
 "`name`、`prefer-stable`、`type`、`version`がそうです。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:900
+#: ../doc/03-cli.md:910
 msgid "See the [Config](06-config.md) chapter for valid configuration options."
 msgstr ""
 "妥当な設定オプションについては[設定](06-config.md)の章を参照してください。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--global (-g):** Operate on the global config file located at "
 "`$COMPOSER_HOME/config.json` by default.  Without this option, this command "
@@ -5069,7 +5107,7 @@ msgstr ""
 "し`--file`により指定されたファイルに作用します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--editor (-e):** Open the local composer.json file using in a text editor "
 "as defined by the `EDITOR` env variable.  With the `--global` option, this "
@@ -5080,19 +5118,19 @@ msgstr ""
 "設定ファイルを開きます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid "**--auth (-a):** Affect auth config file (only used for --editor)."
 msgstr ""
 "**--auth (-a):**\n"
 "認証設定ファイルに作用します（--editorの使用限定です）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid "**--unset:** Remove the configuration element named by `setting-key`."
 msgstr "**--unset:** `setting-key`の名前が付いている設定要素を削除します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--list (-l):** Show the list of current config variables.  With the `--"
 "global` option this lists the global configuration only."
@@ -5101,7 +5139,7 @@ msgstr ""
 "うと大域設定のみを一覧にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--file=\"...\" (-f):** Operate on a specific file instead of "
 "composer.json. Note that this cannot be used in conjunction with the `--"
@@ -5112,7 +5150,7 @@ msgstr ""
 "なお、`--global`オプションと織り交ぜて使うことはできません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--absolute:** Returns absolute paths when fetching `*-dir` config values "
 "instead of relative."
@@ -5121,7 +5159,7 @@ msgstr ""
 "`*-dir`設定値を取得するとき、相対パスではなく絶対パスを返します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--json:** JSON decode the setting value. Only supported for `extra.*`, "
 "`policy.*.ignore`, `policy.advisories.ignore-id`, `policy.ignore-"
@@ -5130,7 +5168,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--merge:** Merge the setting value with the current value instead of "
 "replacing it. Only supported for `extra.*` keys in combination with `--"
@@ -5140,7 +5178,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid ""
 "**--append:** When adding a repository, append it (lowest priority) to the "
 "existing ones instead of prepending it (highest priority)."
@@ -5149,18 +5187,18 @@ msgstr ""
 "のではなく末尾に付ける（低優先）ようにします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:927
+#: ../doc/03-cli.md:937
 msgid "**--source:** Display where the config value is loaded from."
 msgstr "**--source:** 設定値がどこから読み込まれたのかを表示します。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:928
+#: ../doc/03-cli.md:938
 #, no-wrap
 msgid "Modifying Repositories"
 msgstr "リポジトリを変更する"
 
 #. type: Plain text
-#: ../doc/03-cli.md:932
+#: ../doc/03-cli.md:942
 msgid ""
 "In addition to modifying the config section, the `config` command also "
 "supports making changes to the repositories section by using it the "
@@ -5170,13 +5208,13 @@ msgstr ""
 "ジトリ部分を変更することにも対応しています。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:933
+#: ../doc/03-cli.md:943
 #, no-wrap
 msgid "php composer.phar config repositories.foo vcs https://github.com/foo/bar\n"
 msgstr "php composer.phar config repositories.foo vcs https://github.com/foo/bar\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:938
+#: ../doc/03-cli.md:948
 msgid ""
 "If your repository requires more configuration options, you can instead pass "
 "its JSON representation :"
@@ -5185,19 +5223,19 @@ msgstr ""
 "とができます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:939
+#: ../doc/03-cli.md:949
 #, no-wrap
 msgid "php composer.phar config repositories.foo '{\"type\": \"vcs\", \"url\": \"http://svn.example.org/my-project/\", \"trunk-path\": \"master\"}'\n"
 msgstr "php composer.phar config repositories.foo '{\"type\": \"vcs\", \"url\": \"http://svn.example.org/my-project/\", \"trunk-path\": \"master\"}'\n"
 
 #. type: Title ###
-#: ../doc/03-cli.md:943
+#: ../doc/03-cli.md:953
 #, no-wrap
 msgid "Modifying Extra Values"
 msgstr "追加の値を変更する"
 
 #. type: Plain text
-#: ../doc/03-cli.md:947
+#: ../doc/03-cli.md:957
 msgid ""
 "In addition to modifying the config section, the `config` command also "
 "supports making changes to the extra section by using it the following way:"
@@ -5206,13 +5244,13 @@ msgstr ""
 "を変更することにも対応しています。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:948
+#: ../doc/03-cli.md:958
 #, no-wrap
 msgid "php composer.phar config extra.foo.bar value\n"
 msgstr "php composer.phar config extra.foo.bar value\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:954
+#: ../doc/03-cli.md:964
 msgid ""
 "The dots indicate array nesting, a max depth of 3 levels is allowed though. "
 "The above would set `\"extra\": { \"foo\": { \"bar\": \"value\" } }`."
@@ -5221,7 +5259,7 @@ msgstr ""
 "{ \"foo\": { \"bar\": \"value\" } }`を設定します。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:957
+#: ../doc/03-cli.md:967
 msgid ""
 "If you have a complex value to add/modify, you can use the `--json` and `--"
 "merge` flags to edit extra fields as json:"
@@ -5230,19 +5268,19 @@ msgstr ""
 "フィールドをJSONとして編集できます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:958
+#: ../doc/03-cli.md:968
 #, no-wrap
 msgid "php composer.phar config --json extra.foo.bar '{\"baz\": true, \"qux\": []}'\n"
 msgstr "php composer.phar config --json extra.foo.bar '{\"baz\": true, \"qux\": []}'\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:962
+#: ../doc/03-cli.md:972
 #, no-wrap
 msgid "repository / repo"
 msgstr "repository / repo"
 
 #. type: Plain text
-#: ../doc/03-cli.md:965
+#: ../doc/03-cli.md:975
 msgid ""
 "The `repo` command lets you manage repositories in your `composer.json`. It "
 "is more powerful and recommended over using `composer config repositories.*` "
@@ -5257,7 +5295,7 @@ msgstr ""
 "repositories.md)の文書を参照してください。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:968
+#: ../doc/03-cli.md:978
 #, no-wrap
 msgid ""
 "repo [options] list\n"
@@ -5279,18 +5317,18 @@ msgstr ""
 "repo [オプション] disable packagist.org\n"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:986 ../doc/03-cli.md:1022
+#: ../doc/03-cli.md:996 ../doc/03-cli.md:1032
 msgid "**--global (-g):** to modify the global `$COMPOSER_HOME/config.json`."
 msgstr ""
 "**--global (-g):** 大域的な `$COMPOSER_HOME/config.json` を変更します。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:986 ../doc/03-cli.md:1022
+#: ../doc/03-cli.md:996 ../doc/03-cli.md:1032
 msgid "**--file (-f):** to modify a specific file instead of composer.json."
 msgstr "**--file (-f):** composer.jsonの代わりに特定のファイルを変更します。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:986
+#: ../doc/03-cli.md:996
 msgid ""
 "**--append:** to add a repository with lower priority (by default "
 "repositories are prepended and have thus higher priority than existing ones)."
@@ -5300,7 +5338,7 @@ msgstr ""
 "したがって既存のものより高い優先度があります）。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:986
+#: ../doc/03-cli.md:996
 msgid ""
 "**--before [name]:** to insert the new repository before an existing "
 "repository named `[name]`."
@@ -5309,7 +5347,7 @@ msgstr ""
 "新しいリポジトリを既存の `[名前]` という名前のリポジトリの前に挿入します。"
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:986
+#: ../doc/03-cli.md:996
 msgid ""
 "**--after [name]:** to insert the new repository after an existing "
 "repository named `[name]`. The `[name]` must match an existing repository "
@@ -5320,13 +5358,13 @@ msgstr ""
 "`[名前]` は既存のリポジトリ名に合致しなければなりません。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:987 ../doc/03-cli.md:1023
+#: ../doc/03-cli.md:997 ../doc/03-cli.md:1033
 #, no-wrap
 msgid "Examples"
 msgstr "例"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:989
+#: ../doc/03-cli.md:999
 #, no-wrap
 msgid ""
 "php composer.phar repo list\n"
@@ -5354,13 +5392,13 @@ msgstr ""
 "php composer.phar repo enable packagist.org\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1003 ../doc/06-config.md:158
+#: ../doc/03-cli.md:1013 ../doc/06-config.md:158
 #, no-wrap
 msgid "policy"
 msgstr "policy"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1006
+#: ../doc/03-cli.md:1016
 msgid ""
 "The `policy` command lets you manage custom dependency policies and their "
 "sources in your `composer.json` under `config.policy`. A source points "
@@ -5376,7 +5414,7 @@ msgstr ""
 "れます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1008
+#: ../doc/03-cli.md:1018
 #, no-wrap
 msgid "Built-in dependency policies (`advisories`, `malware`, `abandoned`) do not accept sources and are rejected. To change their settings, use `composer config policy.<policy>.<field>` instead — see the [policy](06-config.md#policy) config documentation.\n"
 msgstr ""
@@ -5385,7 +5423,7 @@ msgstr ""
 "構成の文書については[方針](06-config.md#policy)をご参照ください。\n"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1011
+#: ../doc/03-cli.md:1021
 #, no-wrap
 msgid ""
 "policy [options] add-source [policy-name] [source-type] [url]\n"
@@ -5395,7 +5433,7 @@ msgstr ""
 "policy [オプション] add-source [ポリシー名] [JSONのソース定義]\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1017
+#: ../doc/03-cli.md:1027
 msgid ""
 "Currently only `url` is supported as `source-type`, and URLs must start with "
 "`https://`."
@@ -5404,7 +5442,7 @@ msgstr ""
 "なりません。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1025
+#: ../doc/03-cli.md:1035
 #, no-wrap
 msgid ""
 "php composer.phar policy add-source my-list url https://example.org/list.json\n"
@@ -5414,13 +5452,13 @@ msgstr ""
 "php composer.phar policy add-source my-list '{\"type\":\"url\",\"url\":\"https://example.org/list.json\"}'\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1030
+#: ../doc/03-cli.md:1040
 #, no-wrap
 msgid "create-project"
 msgstr "create-project"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1035
+#: ../doc/03-cli.md:1045
 msgid ""
 "You can use Composer to create new projects from an existing package. This "
 "is the equivalent of doing a git clone/svn checkout followed by a `composer "
@@ -5432,23 +5470,23 @@ msgstr ""
 "ことと等価です。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1037
+#: ../doc/03-cli.md:1047
 msgid "There are several applications for this:"
 msgstr "このコマンドにはいくつかの活用法があります。"
 
 #. type: Bullet: '1. '
-#: ../doc/03-cli.md:1042
+#: ../doc/03-cli.md:1052
 msgid "You can deploy application packages."
 msgstr "アプリケーションパッケージをデプロイできます。"
 
 #. type: Bullet: '2. '
-#: ../doc/03-cli.md:1042
+#: ../doc/03-cli.md:1052
 msgid ""
 "You can check out any package and start developing on patches for example."
 msgstr "任意のパッケージをチェックアウトして、例えばパッチを開発できます。"
 
 #. type: Bullet: '3. '
-#: ../doc/03-cli.md:1042
+#: ../doc/03-cli.md:1052
 msgid ""
 "Projects with multiple developers can use this feature to bootstrap the "
 "initial application for development."
@@ -5457,7 +5495,7 @@ msgstr ""
 "ケーションに着手できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1046
+#: ../doc/03-cli.md:1056
 msgid ""
 "To create a new project using Composer you can use the `create-project` "
 "command.  Pass it a package name, and the directory to create the project "
@@ -5470,20 +5508,20 @@ msgstr ""
 "す。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1048
+#: ../doc/03-cli.md:1058
 msgid ""
 "If the directory does not currently exist, it will be created during "
 "installation."
 msgstr "ディレクトリがその時点で存在しなければインストールの過程で作られます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1049
+#: ../doc/03-cli.md:1059
 #, no-wrap
 msgid "php composer.phar create-project composer/hello-world my-project\n"
 msgstr "php composer.phar create-project composer/hello-world my-project\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1055
+#: ../doc/03-cli.md:1065
 msgid ""
 "It is also possible to run the command without params in a directory with an "
 "existing `composer.json` file to bootstrap a project."
@@ -5492,18 +5530,18 @@ msgstr ""
 "数がなくともコマンドを走らせることができます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1057
+#: ../doc/03-cli.md:1067
 msgid "By default the command checks for the packages on packagist.org."
 msgstr "既定ではコマンドはパッケージをpackagist.orgで確認します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--stability (-s):** Minimum stability of package. Defaults to `stable`."
 msgstr "**--stability (-s):** パッケージの最小安定性です。`stable`が既定です。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--repository:** Provide a custom repository to search for the package, "
 "which will be used instead of packagist. Can be either an HTTP URL pointing "
@@ -5521,7 +5559,7 @@ msgstr ""
 "これを複数回使って複数のリポジトリを構成できます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--add-repository:** Add the custom repository in the composer.json. If a "
 "lock file is present, it will be deleted and an update will be run instead "
@@ -5533,17 +5571,17 @@ msgstr ""
 "ます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid "**--dev:** Install packages listed in `require-dev`."
 msgstr "**--dev:** `require-dev`に挙げられたパッケージをインストールします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid "**--no-dev:** Disables installation of require-dev packages."
 msgstr "**--no-dev:** require-devのパッケージのインストールを無効にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--no-scripts:** Disables the execution of the scripts defined in the root "
 "package."
@@ -5552,7 +5590,7 @@ msgstr ""
 "根幹パッケージで定義されているスクリプトの実行を無効にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--no-secure-http:** Disable the secure-http config option temporarily "
 "while installing the root package. Use at your own risk. Using this flag is "
@@ -5565,7 +5603,7 @@ msgstr ""
 "このフラグを使うのは関心しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--keep-vcs:** Skip the deletion of the VCS metadata for the created "
 "project. This is mostly useful if you run the command in non-interactive "
@@ -5576,18 +5614,18 @@ msgstr ""
 "これが役に立つのはコマンドを非対話的なモードで走らせているときが殆どです。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid "**--remove-vcs:** Force-remove the VCS metadata without prompting."
 msgstr "**--remove-vcs:** プロンプト無しにVCSメタデータを強制削除します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid "**--no-install:** Disables installation of the vendors."
 msgstr "**--no-install:** ベンダーのインストールを無効にします。"
 
 # TODO: formatの表現が重複しています、上流に報告
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--require:** Require additional package(s) to be added to composer.json "
 "after installing the project. If a lock file is present it will be deleted "
@@ -5603,7 +5641,7 @@ msgstr ""
 "制約を指定したければ`foo/bar:1.0.0`の形式にすべきです。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1108
+#: ../doc/03-cli.md:1118
 msgid ""
 "**--ask:** Ask the user to provide a target directory for the new project."
 msgstr ""
@@ -5611,13 +5649,13 @@ msgstr ""
 "ます。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1109
+#: ../doc/03-cli.md:1119
 #, no-wrap
 msgid "dump-autoload / dumpautoload"
 msgstr "dump-autoload / dumpautoload"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1114
+#: ../doc/03-cli.md:1124
 msgid ""
 "If you need to update the autoloader because of new classes in a classmap "
 "package for example, you can use `dump-autoload` to do that without having "
@@ -5628,7 +5666,7 @@ msgstr ""
 "使えます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1121
+#: ../doc/03-cli.md:1131
 msgid ""
 "Additionally, it can dump an optimized autoloader that converts PSR-0/4 "
 "packages into classmap ones for performance reasons. In large applications "
@@ -5646,7 +5684,7 @@ msgstr ""
 "きます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--optimize (-o):** Convert PSR-0/4 autoloading to classmap to get a faster "
 "autoloader. This is recommended especially for production, but can take a "
@@ -5659,7 +5697,7 @@ msgstr ""
 "で有効になっていません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--classmap-authoritative (-a):** Autoload classes from the classmap only.  "
 "Implicitly enables `--optimize`."
@@ -5668,12 +5706,12 @@ msgstr ""
 "ます。暗に`--optimize`を有効します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid "**--apcu:** Use APCu to cache found/not-found classes."
 msgstr "**--apcu:** APCuを使って、クラスの有無をキャッシュします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--apcu-prefix:** Use a custom prefix for the APCu autoloader cache.  "
 "Implicitly enables `--apcu`."
@@ -5682,14 +5720,14 @@ msgstr ""
 "に`--apcu`を有効にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid "**--dry-run:** Outputs the operations but will not execute anything."
 msgstr ""
 "**--dry-run:**\n"
 "操作内容を出力しますが、何も実行しません。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--no-dev:** Disables autoload-dev rules. Composer will by default infer "
 "this automatically according to the last `install` or `update` `--no-dev` "
@@ -5700,7 +5738,7 @@ msgstr ""
 "随って自動的にこれを推測します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--dev:** Enables autoload-dev rules. Composer will by default infer this "
 "automatically according to the last `install` or `update` `--no-dev` state."
@@ -5710,7 +5748,7 @@ msgstr ""
 "随って自動的にこれを推測します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--ignore-platform-reqs:** ignore all `php`, `hhvm`, `lib-*` and `ext-*` "
 "requirements and skip the [platform check](07-runtime.md#platform-check) for "
@@ -5721,7 +5759,7 @@ msgstr ""
 "す。[`platform`](06-config.md#platform)設定オプションも参照してください。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--ignore-platform-req:** ignore a specific platform requirement (`php`, "
 "`hhvm`, `lib-*` and `ext-*`) and skip the [platform check](07-"
@@ -5734,7 +5772,7 @@ msgstr ""
 "ワイルドカードを使って複数の要件を無視できます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--strict-psr:** Return a failed exit code (1) if PSR-4 or PSR-0 mapping "
 "errors are present in the current project (dependencies excluded). Requires "
@@ -5746,7 +5784,7 @@ msgstr ""
 "動作には`--optimize`が必要です。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1147
+#: ../doc/03-cli.md:1157
 msgid ""
 "**--strict-ambiguous:** Return a failed exit code (2) if the same class is "
 "found in multiple files. It also checks if files or folders exist with "
@@ -5760,31 +5798,31 @@ msgstr ""
 "動作には`--optimize`が必要です。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1148
+#: ../doc/03-cli.md:1158
 #, no-wrap
 msgid "clear-cache / clearcache / cc"
 msgstr "clear-cache / clearcache / cc"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1151
+#: ../doc/03-cli.md:1161
 msgid "Deletes all content from Composer's cache directories."
 msgstr "Composerのキャッシュディレクトリから全ての内容を削除します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1155
+#: ../doc/03-cli.md:1165
 msgid "**--gc:** Only run garbage collection, not a full cache clear"
 msgstr ""
 "**--gc:** ガベージコレクションのみを走らせます。完全なキャッシュの消去は行い"
 "ません。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1156
+#: ../doc/03-cli.md:1166
 #, no-wrap
 msgid "licenses"
 msgstr "licenses"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1160
+#: ../doc/03-cli.md:1170
 msgid ""
 "Lists the name, version and license of every package installed. Use `--"
 "format=json` to get machine-readable output."
@@ -5794,7 +5832,7 @@ msgstr ""
 "`--format-json`を使うと、機械で読み込みやすい出力が得られます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1166
+#: ../doc/03-cli.md:1176
 msgid ""
 "**--locked:** List licenses from the lock file, regardless of what is "
 "currently in vendor dir."
@@ -5804,7 +5842,7 @@ msgstr ""
 "現時点でベンダーディレクトリに何があるか無関係です。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1166
+#: ../doc/03-cli.md:1176
 msgid ""
 "**--format:** Format of the output: text, json or summary (default: "
 "\"text\")."
@@ -5814,20 +5852,20 @@ msgstr ""
 "text、json、summaryの何れかです（既定では「text」）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1166
+#: ../doc/03-cli.md:1176
 msgid "**--no-dev:** Remove dev dependencies from the output."
 msgstr ""
 "**--no-dev:**\n"
 "出力から開発依存関係を除きます。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1167
+#: ../doc/03-cli.md:1177
 #, no-wrap
 msgid "run-script / run"
 msgstr "run-script / run"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1171
+#: ../doc/03-cli.md:1181
 msgid ""
 "To run [scripts](articles/scripts.md) manually you can use this command, "
 "give it the script name and optionally any required arguments."
@@ -5836,35 +5874,35 @@ msgstr ""
 "できます。スクリプト名と任意で必要な引数を与えます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1178
+#: ../doc/03-cli.md:1188
 msgid "**--timeout:** Set the script timeout in seconds, or 0 for no timeout."
 msgstr ""
 "**--timeout:** スクリプトの制限時間を秒単位で設定します。0は制限時間無しで"
 "す。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1178
+#: ../doc/03-cli.md:1188
 msgid "**--dev:** Sets the dev mode."
 msgstr "**--dev:** 開発モードを設定します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1178
+#: ../doc/03-cli.md:1188
 msgid "**--no-dev:** Disable dev mode."
 msgstr "**--no-dev:** 開発モードを無効にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1178
+#: ../doc/03-cli.md:1188
 msgid "**--list (-l):** List user defined scripts."
 msgstr "**--list (-l):** 利用者が定義したスクリプトを一覧にします。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1179
+#: ../doc/03-cli.md:1189
 #, no-wrap
 msgid "exec"
 msgstr "exec"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1184
+#: ../doc/03-cli.md:1194
 msgid ""
 "Executes a vendored binary/script. You can execute any command and this will "
 "ensure that the Composer bin-dir is pushed on your PATH before the command "
@@ -5875,18 +5913,18 @@ msgstr ""
 "に加えられます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1188
+#: ../doc/03-cli.md:1198
 msgid "**--list (-l):** List the available Composer binaries."
 msgstr "**--list (-l):** 利用できるComposerのバイナリを一覧にします。"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1189
+#: ../doc/03-cli.md:1199
 #, no-wrap
 msgid "diagnose"
 msgstr "diagnose"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1194
+#: ../doc/03-cli.md:1204
 msgid ""
 "If you think you found a bug, or something is behaving strangely, you might "
 "want to run the `diagnose` command to perform automated checks for many "
@@ -5896,19 +5934,19 @@ msgstr ""
 "くある問題について自動化された検査を実施できます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1195
+#: ../doc/03-cli.md:1205
 #, no-wrap
 msgid "php composer.phar diagnose\n"
 msgstr "php composer.phar diagnose\n"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1199 ../doc/04-schema.md:1082
+#: ../doc/03-cli.md:1209 ../doc/04-schema.md:1082
 #, no-wrap
 msgid "archive"
 msgstr "archive"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1204
+#: ../doc/03-cli.md:1214
 msgid ""
 "This command is used to generate a zip/tar archive for a given package in a "
 "given version. It can also be used to archive your entire project without "
@@ -5920,13 +5958,13 @@ msgstr ""
 "ともできます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1205
+#: ../doc/03-cli.md:1215
 #, no-wrap
 msgid "php composer.phar archive vendor/package 2.0.21 --format=zip\n"
 msgstr "php composer.phar archive vendor/package 2.0.21 --format=zip\n"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1218
+#: ../doc/03-cli.md:1228
 msgid ""
 "**--format (-f):** Format of the resulting archive: tar, tar.gz, tar.bz2 or "
 "zip (default: \"tar\")."
@@ -5935,17 +5973,17 @@ msgstr ""
 "れかです（既定：「tar」）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1218
+#: ../doc/03-cli.md:1228
 msgid "**--dir:** Write the archive to this directory (default: \".\")"
 msgstr "**--dir:** アーカイブをこのディレクトリに書き出します（既定：「.」）。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1218
+#: ../doc/03-cli.md:1228
 msgid "**--file:** Write the archive with the given file name."
 msgstr "**--file:** 与えられたファイル名でアーカイブを書き出します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1218
+#: ../doc/03-cli.md:1228
 msgid ""
 "**--ignore-filters:** Don't apply the usual exclude rules, so files marked "
 "`export-ignore` in `.gitattributes` or listed in [archive.exclude](04-"
@@ -5953,14 +5991,14 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: ../doc/03-cli.md:1219 ../doc/06-config.md:217 ../doc/06-config.md:356
+#: ../doc/03-cli.md:1229 ../doc/06-config.md:217 ../doc/06-config.md:356
 #: ../doc/06-config.md:427 ../doc/06-config.md:773
 #, no-wrap
 msgid "audit"
 msgstr "audit"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1226
+#: ../doc/03-cli.md:1236
 msgid ""
 "This command is used to audit the packages you have installed against "
 "defined dependency policies, such as security advisories. It checks for and "
@@ -5981,7 +6019,7 @@ msgstr ""
 "ジ、あるいは別の依存関係のポリシーに合致したパッケージも検出されます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1229
+#: ../doc/03-cli.md:1239
 msgid ""
 "The audit command determines if there are vulnerable, abandoned, malware "
 "packages, or packages matched by other dependency policies and returns the "
@@ -5992,12 +6030,12 @@ msgstr ""
 "かったものに基づいて、以下の終了コードを返します。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1232
+#: ../doc/03-cli.md:1242
 msgid "`0` No issues;"
 msgstr "`0` は、問題なし"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1232
+#: ../doc/03-cli.md:1242
 msgid ""
 "`1` Found packages matching dependency policies or failed due to missing "
 "required packages."
@@ -6006,18 +6044,18 @@ msgstr ""
 "失敗したパッケージが見つかりました。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1233
+#: ../doc/03-cli.md:1243
 #, no-wrap
 msgid "php composer.phar audit\n"
 msgstr "php composer.phar audit\n"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid "**--no-dev:** Disables auditing of require-dev packages."
 msgstr "**--no-dev:** require-devのパッケージの監査を無効にします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid ""
 "**--direct (-D):** Only audit packages directly required by the root "
 "package, skipping transitive dependencies."
@@ -6027,7 +6065,7 @@ msgstr ""
 "飛ばします。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid ""
 "**--format (-f):** Audit output format. Must be \"table\" (default), "
 "\"plain\", \"json\", or \"summary\"."
@@ -6036,7 +6074,7 @@ msgstr ""
 "「plain」、「json」、「summary」の何れかです。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid ""
 "**--locked:** Audit packages from the lock file, regardless of what is "
 "currently in vendor dir."
@@ -6046,7 +6084,7 @@ msgstr ""
 "現時点でベンダーディレクトリに何があるかは無視されます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid ""
 "**--abandoned:** Behavior on abandoned packages. Must be \"ignore\", "
 "\"report\", or \"fail\".  See also [config.audit.abandoned](06-"
@@ -6060,7 +6098,7 @@ msgstr ""
 "このフラグを渡すと、構成値と環境変数がオーバーライドされます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid ""
 "**--ignore-severity:** Ignore advisories of a certain severity level. Can be "
 "passed one or more time to ignore multiple severities."
@@ -6070,7 +6108,7 @@ msgstr ""
 "複数の深刻度を無視するために1回以上渡せます。"
 
 #. type: Bullet: '* '
-#: ../doc/03-cli.md:1251
+#: ../doc/03-cli.md:1261
 msgid ""
 "**--ignore-unreachable:** Ignore repositories and dependency policy sources "
 "that are unreachable or return a non-200 status code. See also "
@@ -6078,30 +6116,30 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: ../doc/03-cli.md:1252
+#: ../doc/03-cli.md:1262
 #, no-wrap
 msgid "help"
 msgstr "help"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1255
+#: ../doc/03-cli.md:1265
 msgid "To get more information about a certain command, you can use `help`."
 msgstr "あるコマンドについて詳細が知りたければ`help`が使えます。"
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1256
+#: ../doc/03-cli.md:1266
 #, no-wrap
 msgid "php composer.phar help install\n"
 msgstr "php composer.phar help install\n"
 
 #. type: Title ##
-#: ../doc/03-cli.md:1260
+#: ../doc/03-cli.md:1270
 #, no-wrap
 msgid "Command-line completion"
 msgstr "コマンドラインインターフェース"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1264
+#: ../doc/03-cli.md:1274
 msgid ""
 "Command-line completion can be enabled by running the `composer completion --"
 "help` command and following the instructions."
@@ -6111,13 +6149,13 @@ msgstr ""
 "また、以下の手順に従ってください。"
 
 #. type: Title ####
-#: ../doc/03-cli.md:1265 ../doc/06-config.md:540
+#: ../doc/03-cli.md:1275 ../doc/06-config.md:540
 #, no-wrap
 msgid "Environment variables"
 msgstr "環境変数"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1271
+#: ../doc/03-cli.md:1281
 msgid ""
 "You can set a number of environment variables that override certain "
 "settings.  Whenever possible it is recommended to specify these settings in "
@@ -6132,13 +6170,13 @@ msgstr ""
 "はありません。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1272
+#: ../doc/03-cli.md:1282
 #, no-wrap
 msgid "COMPOSER"
 msgstr "COMPOSER"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1276
+#: ../doc/03-cli.md:1286
 msgid ""
 "By setting the `COMPOSER` env variable it is possible to set the filename of "
 "`composer.json` to something else."
@@ -6147,18 +6185,18 @@ msgstr ""
 "ものに設定できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1278
+#: ../doc/03-cli.md:1288
 msgid "For example:"
 msgstr "例えば："
 
 #. type: Fenced code block (shell)
-#: ../doc/03-cli.md:1279
+#: ../doc/03-cli.md:1289
 #, no-wrap
 msgid "COMPOSER=composer-other.json php composer.phar install\n"
 msgstr "COMPOSER=composer-other.json php composer.phar install\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1284
+#: ../doc/03-cli.md:1294
 msgid ""
 "The generated lock file will use the same name: `composer-other.lock` in "
 "this example."
@@ -6167,13 +6205,13 @@ msgstr ""
 "この例では`composer-other.lock`です。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1285
+#: ../doc/03-cli.md:1295
 #, no-wrap
 msgid "COMPOSER_ALLOW_SUPERUSER"
 msgstr "COMPOSER_ALLOW_SUPERUSER"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1290
+#: ../doc/03-cli.md:1300
 msgid ""
 "If set to 1, this env disables the warning about running commands as root/"
 "super user.  It also disables automatic clearing of sudo sessions, so you "
@@ -6186,13 +6224,13 @@ msgstr ""
 "のある利用者として、常時Composerを使うときにのみ設定するようにしてください。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1291
+#: ../doc/03-cli.md:1301
 #, no-wrap
 msgid "COMPOSER_ALLOW_UNSAFE_PHAR_METADATA"
 msgstr "COMPOSER_ALLOW_UNSAFE_PHAR_METADATA"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1298
+#: ../doc/03-cli.md:1308
 #, no-wrap
 msgid ""
 "This env var only has an effect on PHP versions before 8.0. On those versions Composer\n"
@@ -6208,13 +6246,13 @@ msgstr ""
 "PHP 8.0+では影響がなくこの設定を無視します。\n"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1299
+#: ../doc/03-cli.md:1309
 #, no-wrap
 msgid "COMPOSER_ALLOW_XDEBUG"
 msgstr "COMPOSER_ALLOW_XDEBUG"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1302
+#: ../doc/03-cli.md:1312
 msgid ""
 "If set to 1, this env allows running Composer when the Xdebug extension is "
 "enabled, without restarting PHP without it."
@@ -6223,13 +6261,13 @@ msgstr ""
 "Xdebug拡張が有効のときにComposerを走らせられるようにします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1303
+#: ../doc/03-cli.md:1313
 #, no-wrap
 msgid "COMPOSER_AUTH"
 msgstr "COMPOSER_AUTH"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1312
+#: ../doc/03-cli.md:1322
 msgid ""
 "The `COMPOSER_AUTH` var allows you to set up authentication as an "
 "environment variable.  The contents of the variable should be a JSON "
@@ -6249,25 +6287,25 @@ msgstr ""
 "同じことがプロジェクトの`auth.json`ファイルに適用されます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1313
+#: ../doc/03-cli.md:1323
 #, no-wrap
 msgid "COMPOSER_BIN_COMPAT"
 msgstr "COMPOSER_BIN_COMPAT"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1316
+#: ../doc/03-cli.md:1326
 msgid "Override the [`bin-compat`](06-config.md#bin-compat) config setting."
 msgstr ""
 "[`bin-compat`](06-config.md#bin-compat)構成設定をオーバーライドします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1317
+#: ../doc/03-cli.md:1327
 #, no-wrap
 msgid "COMPOSER_BIN_DIR"
 msgstr "COMPOSER_BIN_DIR"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1321
+#: ../doc/03-cli.md:1331
 msgid ""
 "By setting this option you can change the `bin` ([Vendor Binaries](articles/"
 "vendor-binaries.md))  directory to something other than `vendor/bin`."
@@ -6276,13 +6314,13 @@ msgstr ""
 "vendor-binaries.md)）を`vendor/bin`とは違う別のどこかに変更できます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1322
+#: ../doc/03-cli.md:1332
 #, no-wrap
 msgid "COMPOSER_CACHE_DIR"
 msgstr "COMPOSER_CACHE_DIR"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1326
+#: ../doc/03-cli.md:1336
 msgid ""
 "The `COMPOSER_CACHE_DIR` var allows you to change the Composer cache "
 "directory, which is also configurable via the [`cache-dir`](06-"
@@ -6293,7 +6331,7 @@ msgstr ""
 "[`cache-dir`](06-config.md#cache-dir)オプションを介しても設定できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1332
+#: ../doc/03-cli.md:1342
 #, no-wrap
 msgid ""
 "By default, it points to `C:\\Users\\<user>\\AppData\\Local\\Composer` (or `%LOCALAPPDATA%/Composer`) on Windows.\n"
@@ -6306,20 +6344,20 @@ msgstr ""
 "\\*nixシステムでは[XDG Base Directory Specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html)に従い、`$XDG_CACHE_HOME/composer`を指します。他の\\*nixシステムとmacOSにおいては`$COMPOSER_HOME/cache`を指します。\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1335
+#: ../doc/03-cli.md:1345
 msgid ""
 "See [Caching Composer dependencies](articles/caching.md) for how to cache it "
 "in CI and container builds."
 msgstr ""
 
 #. type: Title ###
-#: ../doc/03-cli.md:1336
+#: ../doc/03-cli.md:1346
 #, no-wrap
 msgid "COMPOSER_CAFILE"
 msgstr "COMPOSER_CAFILE"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1340
+#: ../doc/03-cli.md:1350
 msgid ""
 "By setting this environmental value, you can set a path to a certificate "
 "bundle file to be used during SSL/TLS peer verification."
@@ -6328,13 +6366,13 @@ msgstr ""
 "検証で使えるようにします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1341
+#: ../doc/03-cli.md:1351
 #, no-wrap
 msgid "COMPOSER_DISABLE_XDEBUG_WARN"
 msgstr "COMPOSER_DISABLE_XDEBUG_WARN"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1344
+#: ../doc/03-cli.md:1354
 msgid ""
 "If set to 1, this env suppresses a warning when Composer is running with the "
 "Xdebug extension enabled."
@@ -6343,13 +6381,13 @@ msgstr ""
 "の環境変数により抑制します。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1345
+#: ../doc/03-cli.md:1355
 #, no-wrap
 msgid "COMPOSER_DISCARD_CHANGES"
 msgstr "COMPOSER_DISCARD_CHANGES"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1348
+#: ../doc/03-cli.md:1358
 msgid ""
 "This env var controls the [`discard-changes`](06-config.md#discard-changes) "
 "config option."
@@ -6358,25 +6396,25 @@ msgstr ""
 "を制御します。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1349
+#: ../doc/03-cli.md:1359
 #, no-wrap
 msgid "COMPOSER_FUND"
 msgstr "COMPOSER_FUND"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1352
+#: ../doc/03-cli.md:1362
 msgid "If set to 0, this env suppresses funding notices when installing."
 msgstr ""
 "この環境変数を0に設定すると、インンストール時に投資のお知らせを抑制します。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1353
+#: ../doc/03-cli.md:1363
 #, no-wrap
 msgid "COMPOSER_HOME"
 msgstr "COMPOSER_HOME"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1358
+#: ../doc/03-cli.md:1368
 msgid ""
 "The `COMPOSER_HOME` var allows you to change the Composer home directory. "
 "This is a hidden, global (per-user on the machine) directory that is shared "
@@ -6387,7 +6425,7 @@ msgstr ""
 "レクトリです。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1360
+#: ../doc/03-cli.md:1370
 msgid ""
 "Use `composer config --global home` to see the location of the home "
 "directory."
@@ -6396,7 +6434,7 @@ msgstr ""
 "さい。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1366
+#: ../doc/03-cli.md:1376
 #, no-wrap
 msgid ""
 "By default, it points to `C:\\Users\\<user>\\AppData\\Roaming\\Composer` on Windows\n"
@@ -6407,7 +6445,7 @@ msgid ""
 msgstr "既定では、Windowsにおいては`C:\\Users\\<user>\\AppData\\Roaming\\Composer`を、macOSにおいては`/Users/<user>/.composer`を指します。\\*nixシステムでは[XDG Base Directory Specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html)に従い、`$XDG_CONFIG_HOME/composer`を指します。他の\\*nixシステムでは`/home/<user>/.composer`を指します。\n"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1370
+#: ../doc/03-cli.md:1380
 msgid ""
 "This directory holds the public keys used to verify Composer downloads "
 "during `self-update`, so it must be writable only by the user that owns the "
@@ -6418,13 +6456,13 @@ msgstr ""
 "よってのみ書き込みできなければならず信頼された場所として扱われるべきです。"
 
 #. type: Title ####
-#: ../doc/03-cli.md:1371
+#: ../doc/03-cli.md:1381
 #, no-wrap
 msgid "COMPOSER_HOME/config.json"
 msgstr "COMPOSER_HOME/config.json"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1377
+#: ../doc/03-cli.md:1387
 msgid ""
 "You may put a `config.json` file into the location which `COMPOSER_HOME` "
 "points to. Composer will partially (only `config` and `repositories` keys) "
@@ -6437,7 +6475,7 @@ msgstr ""
 "す。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1380
+#: ../doc/03-cli.md:1390
 msgid ""
 "This file allows you to set [repositories](05-repositories.md) and "
 "[configuration](06-config.md) for the user's projects."
@@ -6446,7 +6484,7 @@ msgstr ""
 "と[構成](06-config.md)を設定できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1383
+#: ../doc/03-cli.md:1393
 msgid ""
 "In case global configuration matches _local_ configuration, the _local_ "
 "configuration in the project's `composer.json` always wins."
@@ -6455,13 +6493,13 @@ msgstr ""
 "常に優先されます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1384
+#: ../doc/03-cli.md:1394
 #, no-wrap
 msgid "COMPOSER_HTACCESS_PROTECT"
 msgstr "COMPOSER_HTACCESS_PROTECT"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1388
+#: ../doc/03-cli.md:1398
 msgid ""
 "Defaults to `1`. If set to `0`, Composer will not create `.htaccess` files "
 "in the Composer home, cache, and data directories."
@@ -6470,24 +6508,24 @@ msgstr ""
 "タディレクトリに`.htaccess`ファイルを作りません。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1389
+#: ../doc/03-cli.md:1399
 #, no-wrap
 msgid "COMPOSER_MEMORY_LIMIT"
 msgstr "COMPOSER_MEMORY_LIMIT"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1392
+#: ../doc/03-cli.md:1402
 msgid "If set, the value is used as php's memory_limit."
 msgstr "設定すると、その値がphpのメモリ上限として使われます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1393
+#: ../doc/03-cli.md:1403
 #, no-wrap
 msgid "COMPOSER_MIRROR_PATH_REPOS"
 msgstr "COMPOSER_MIRROR_PATH_REPOS"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1398
+#: ../doc/03-cli.md:1408
 msgid ""
 "If set to 1, this env changes the default path repository strategy to "
 "`mirror` instead of `symlink`. As it is the default strategy being set it "
@@ -6498,14 +6536,14 @@ msgstr ""
 "上書きすることもできます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1399
+#: ../doc/03-cli.md:1409
 #, no-wrap
 msgid "COMPOSER_NO_INTERACTION"
 msgstr "COMPOSER_NO_INTERACTION"
 
 # TODO: build box/CIについてもう少し訳を考える
 #. type: Plain text
-#: ../doc/03-cli.md:1403
+#: ../doc/03-cli.md:1413
 msgid ""
 "If set to 1, this env var will make Composer behave as if you passed the `--"
 "no-interaction` flag to every command. This can be set on build boxes/CI."
@@ -6515,13 +6553,13 @@ msgstr ""
 "build box/CIで設定できます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1404
+#: ../doc/03-cli.md:1414
 #, no-wrap
 msgid "COMPOSER_PROCESS_TIMEOUT"
 msgstr "COMPOSER_PROCESS_TIMEOUT"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1408
+#: ../doc/03-cli.md:1418
 msgid ""
 "This env var controls the time Composer waits for commands (such as git "
 "commands) to finish executing. The default value is 300 seconds (5 minutes)."
@@ -6530,13 +6568,13 @@ msgstr ""
 "します。既定値は300秒（5分）です。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1409
+#: ../doc/03-cli.md:1419
 #, no-wrap
 msgid "COMPOSER_ROOT_VERSION"
 msgstr "COMPOSER_ROOT_VERSION"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1413
+#: ../doc/03-cli.md:1423
 msgid ""
 "By setting this var you can specify the version of the root package, if it "
 "cannot be guessed from VCS info and is not present in `composer.json`."
@@ -6545,13 +6583,13 @@ msgstr ""
 "ず、`composer.json`にもないときに、そのバージョンを指定できます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1414
+#: ../doc/03-cli.md:1424
 #, no-wrap
 msgid "COMPOSER_VENDOR_DIR"
 msgstr "COMPOSER_VENDOR_DIR"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1418
+#: ../doc/03-cli.md:1428
 msgid ""
 "By setting this var you can make Composer install the dependencies into a "
 "directory other than `vendor`."
@@ -6560,13 +6598,13 @@ msgstr ""
 "ストールさせられます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1419
+#: ../doc/03-cli.md:1429
 #, no-wrap
 msgid "COMPOSER_RUNTIME_ENV"
 msgstr "COMPOSER_RUNTIME_ENV"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1427
+#: ../doc/03-cli.md:1437
 msgid ""
 "This lets you hint under which environment Composer is running, which can "
 "help Composer work around some environment specific issues. The only value "
@@ -6586,31 +6624,31 @@ msgstr ""
 "しょう。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1428
+#: ../doc/03-cli.md:1438
 #, no-wrap
 msgid "http_proxy or HTTP_PROXY"
 msgstr "http_proxyやHTTP_PROXY"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1429
+#: ../doc/03-cli.md:1439
 #, no-wrap
 msgid "HTTP_PROXY_REQUEST_FULLURI"
 msgstr "HTTP_PROXY_REQUEST_FULLURI"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1430
+#: ../doc/03-cli.md:1440
 #, no-wrap
 msgid "HTTPS_PROXY_REQUEST_FULLURI"
 msgstr "HTTPS_PROXY_REQUEST_FULLURI"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1431
+#: ../doc/03-cli.md:1441
 #, no-wrap
 msgid "no_proxy or NO_PROXY"
 msgstr "no_proxyやNO_PROXY"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1435
+#: ../doc/03-cli.md:1445
 msgid ""
 "See the [proxy documentation](faqs/how-to-use-composer-behind-a-proxy.md) "
 "for more details on how to use proxy env vars."
@@ -6619,13 +6657,13 @@ msgstr ""
 "how-to-use-composer-behind-a-proxy.md)を参照してください。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1436
+#: ../doc/03-cli.md:1446
 #, no-wrap
 msgid "COMPOSER_MAX_PARALLEL_HTTP"
 msgstr "COMPOSER_MAX_PARALLEL_HTTP"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1442
+#: ../doc/03-cli.md:1452
 msgid ""
 "Set to an integer to configure how many files can be downloaded in parallel. "
 "This defaults to 12 and must be between 1 and 50. If your proxy has issues "
@@ -6638,13 +6676,13 @@ msgstr ""
 "この値を増加させても一般には効率性が上がる結果にはならないでしょう。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1443
+#: ../doc/03-cli.md:1453
 #, no-wrap
 msgid "COMPOSER_HTTP_STALL_TIMEOUT"
 msgstr "COMPOSER_HTTP_STALL_TIMEOUT"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1449
+#: ../doc/03-cli.md:1459
 msgid ""
 "Set to a number of seconds after which a download that received no data at "
 "all is aborted and retried. This defaults to 30. Set it higher if a server "
@@ -6653,13 +6691,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: ../doc/03-cli.md:1450
+#: ../doc/03-cli.md:1460
 #, no-wrap
 msgid "COMPOSER_MAX_PARALLEL_PROCESSES"
 msgstr "COMPOSER_MAX_PARALLEL_PROCESSES"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1454
+#: ../doc/03-cli.md:1464
 msgid ""
 "Set to an integer to configure how many processes can be executed in "
 "parallel.  This defaults to 10 and must be between 1 and 50."
@@ -6668,13 +6706,13 @@ msgstr ""
 "parallel.  This defaults to 10 and must be between 1 and 50."
 
 #. type: Title ###
-#: ../doc/03-cli.md:1455
+#: ../doc/03-cli.md:1465
 #, no-wrap
 msgid "COMPOSER_IPRESOLVE"
 msgstr "COMPOSER_IPRESOLVE"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1459
+#: ../doc/03-cli.md:1469
 msgid ""
 "Set to `4` or `6` to force IPv4 or IPv6 DNS resolution. This only works when "
 "the curl extension is used for downloads."
@@ -6683,13 +6721,13 @@ msgstr ""
 "ダウンロード用にcurl拡張が使用されている場合にのみ機能します。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1460
+#: ../doc/03-cli.md:1470
 #, no-wrap
 msgid "COMPOSER_SELF_UPDATE_TARGET"
 msgstr "COMPOSER_SELF_UPDATE_TARGET"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1463
+#: ../doc/03-cli.md:1473
 msgid ""
 "If set, makes the self-update command write the new Composer phar file into "
 "that path instead of overwriting itself. Useful for updating Composer on a "
@@ -6700,13 +6738,13 @@ msgstr ""
 "ムでComposerを更新するときに便利です。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1464
+#: ../doc/03-cli.md:1474
 #, no-wrap
 msgid "COMPOSER_DISABLE_NETWORK"
 msgstr "COMPOSER_DISABLE_NETWORK"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1468
+#: ../doc/03-cli.md:1478
 msgid ""
 "If set to `1`, disables network access (best effort). This can be used for "
 "debugging or to run Composer on a plane or a starship with poor connectivity."
@@ -6715,7 +6753,7 @@ msgstr ""
 "はComposerをデバッグしたり貧弱な接続環境下で走らせたりするのに使えます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1471
+#: ../doc/03-cli.md:1481
 msgid ""
 "If set to `prime`, GitHub VCS repositories will prime the cache, so it can "
 "then be used fully offline with `1`."
@@ -6724,13 +6762,13 @@ msgstr ""
 "くため、`1`で完全にオフラインで使えるようになります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1472
+#: ../doc/03-cli.md:1482
 #, no-wrap
 msgid "COMPOSER_DEBUG_EVENTS"
 msgstr "COMPOSER_DEBUG_EVENTS"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1476
+#: ../doc/03-cli.md:1486
 msgid ""
 "If set to `1`, outputs information about events being dispatched, which can "
 "be useful for plugin authors to identify what is firing when exactly."
@@ -6740,13 +6778,13 @@ msgstr ""
 "ません。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1477
+#: ../doc/03-cli.md:1487
 #, no-wrap
 msgid "COMPOSER_SKIP_SCRIPTS"
 msgstr "COMPOSER_SKIP_SCRIPTS"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1480
+#: ../doc/03-cli.md:1490
 msgid ""
 "Accepts a comma-separated list of event names, e.g. `post-install-cmd` for "
 "which scripts execution should be skipped."
@@ -6755,13 +6793,13 @@ msgstr ""
 "例えば、スクリプト実行をスキップするための`post-install-cmd`があります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1481
+#: ../doc/03-cli.md:1491
 #, no-wrap
 msgid "COMPOSER_NO_AUDIT"
 msgstr "COMPOSER_NO_AUDIT"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1484
+#: ../doc/03-cli.md:1494
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--no-audit` option to a "
 "`require`, `update`, `remove` or `create-project` command."
@@ -6770,13 +6808,13 @@ msgstr ""
 "no-audit`オプションを渡すことと等価になります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1485
+#: ../doc/03-cli.md:1495
 #, no-wrap
 msgid "COMPOSER_AUDIT_ABANDONED"
 msgstr "COMPOSER_AUDIT_ABANDONED"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1488
+#: ../doc/03-cli.md:1498
 msgid ""
 "Set to `ignore`, `report` or `fail` to override the [policy.abandoned.audit]"
 "(06-config.md#audit) config option. Has no effect when `policy.abandoned` is "
@@ -6788,13 +6826,13 @@ msgstr ""
 "す。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1489
+#: ../doc/03-cli.md:1499
 #, no-wrap
 msgid "COMPOSER_POLICY"
 msgstr "COMPOSER_POLICY"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1492
+#: ../doc/03-cli.md:1502
 msgid ""
 "Main dependency policy switch. Set to `0` to disable all dependency policy "
 "enforcement on updates, installs and audits, or `1` to enable it. When "
@@ -6812,7 +6850,7 @@ msgstr ""
 "構成値を変えたければ、代わりに`composer config policy 1`を使ってください。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1494
+#: ../doc/03-cli.md:1504
 msgid ""
 "When set to `0`, all policy specific overrides below are ignored — the whole "
 "dependency policy config is short-circuited to disabled."
@@ -6821,13 +6859,13 @@ msgstr ""
 "依存関係のポリシーの構成の全体が短絡され無効になります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1495
+#: ../doc/03-cli.md:1505
 #, no-wrap
 msgid "COMPOSER_NO_BLOCKING"
 msgstr "COMPOSER_NO_BLOCKING"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1498
+#: ../doc/03-cli.md:1508
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--no-blocking` option to "
 "a `require`, `update`, `remove`, `install`, or `create-project` command. "
@@ -6843,19 +6881,19 @@ msgstr ""
 "れた依存関係のポリシーに対して`block`構成オプションをオーバーライドします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1499
+#: ../doc/03-cli.md:1509
 #, no-wrap
 msgid "COMPOSER_NO_SECURITY_BLOCKING"
 msgstr "COMPOSER_NO_SECURITY_BLOCKING"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1502
+#: ../doc/03-cli.md:1512
 msgid "DEPRECATED, use [COMPOSER_NO_BLOCKING](#composer_no_blocking) instead."
 msgstr ""
 "廃用で、[COMPOSER_NO_BLOCKING](#composer_no_blocking)を代用してください。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1504
+#: ../doc/03-cli.md:1514
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--no-security-blocking` "
 "option to a `require`, `update`, `remove`, `install`, or `create-project` "
@@ -6871,13 +6909,13 @@ msgstr ""
 "ます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1505
+#: ../doc/03-cli.md:1515
 #, no-wrap
 msgid "COMPOSER_POLICY_ADVISORIES_BLOCK"
 msgstr "COMPOSER_POLICY_ADVISORIES_BLOCK"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1508
+#: ../doc/03-cli.md:1518
 msgid ""
 "If set to `1`, enables blocking of packages with security advisories during "
 "dependency resolution (equivalent to setting `policy.advisories.block` to "
@@ -6888,13 +6926,13 @@ msgstr ""
 "`0`に設定すれば、遮断を無効にします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1509
+#: ../doc/03-cli.md:1519
 #, no-wrap
 msgid "COMPOSER_POLICY_MALWARE_BLOCK"
 msgstr "COMPOSER_POLICY_MALWARE_BLOCK"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1512
+#: ../doc/03-cli.md:1522
 msgid ""
 "If set to `1`, enables blocking of packages flagged as malware during "
 "dependency resolution (equivalent to setting `policy.malware.block` to "
@@ -6906,13 +6944,13 @@ msgstr ""
 "`0`に設定すれば、遮断を無効にします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1513
+#: ../doc/03-cli.md:1523
 #, no-wrap
 msgid "COMPOSER_POLICY_ABANDONED_BLOCK"
 msgstr "COMPOSER_POLICY_ABANDONED_BLOCK"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1516
+#: ../doc/03-cli.md:1526
 msgid ""
 "If set to `1`, enables blocking of abandoned packages during dependency "
 "resolution (equivalent to setting `policy.abandoned.block` to `true`). If "
@@ -6923,7 +6961,7 @@ msgstr ""
 "`0`に設定すれば、遮断を無効にします。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1518
+#: ../doc/03-cli.md:1528
 msgid ""
 "Value takes precedence over the value of the legacy variable "
 "[COMPOSER_SECURITY_BLOCKING_ABANDONED]"
@@ -6934,13 +6972,13 @@ msgstr ""
 "より優先されます。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1519
+#: ../doc/03-cli.md:1529
 #, no-wrap
 msgid "COMPOSER_SECURITY_BLOCKING_ABANDONED"
 msgstr "COMPOSER_SECURITY_BLOCKING_ABANDONED"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1522
+#: ../doc/03-cli.md:1532
 msgid ""
 "DEPRECATED, use [COMPOSER_POLICY_ABANDONED_BLOCK]"
 "(#composer_policy_abandoned_block) instead."
@@ -6949,7 +6987,7 @@ msgstr ""
 "(#composer_policy_abandoned_block)を代用してください。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1524
+#: ../doc/03-cli.md:1534
 msgid ""
 "If set to `1`, enables blocking of abandoned packages during dependency "
 "resolution (equivalent to setting `audit.block-abandoned` config to `true`). "
@@ -6963,13 +7001,13 @@ msgstr ""
 "ライドします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1525
+#: ../doc/03-cli.md:1535
 #, no-wrap
 msgid "COMPOSER_POLICY_COOLDOWN_PERIOD"
 msgstr "COMPOSER_POLICY_COOLDOWN_PERIOD"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1532
+#: ../doc/03-cli.md:1542
 msgid ""
 "If set to a value accepted by [policy.cooldown.period](06-config.md#period), "
 "such as `\"7 days\"`, `\"24 hours\"` or an integer number of seconds, "
@@ -6981,26 +7019,26 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: ../doc/03-cli.md:1533
+#: ../doc/03-cli.md:1543
 #, no-wrap
 msgid "COMPOSER_POLICY_COOLDOWN_BLOCK"
 msgstr "COMPOSER_POLICY_COOLDOWN_BLOCK"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1537
+#: ../doc/03-cli.md:1547
 msgid ""
 "If set to `1`, forces cooldown blocking on; if set to `0`, disables it. "
 "Overrides the [policy.cooldown.block](06-config.md#block-3) config option."
 msgstr ""
 
 #. type: Title ###
-#: ../doc/03-cli.md:1538
+#: ../doc/03-cli.md:1548
 #, no-wrap
 msgid "COMPOSER_NO_DEV"
 msgstr "COMPOSER_NO_DEV"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1543
+#: ../doc/03-cli.md:1553
 #, no-wrap
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--update-no-dev` option to `require`\n"
@@ -7011,13 +7049,13 @@ msgstr ""
 "`COMPOSER_NO_DEV=0`を設定することで1回のコマンドについてこの設定を上書きできます。\n"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1544
+#: ../doc/03-cli.md:1554
 #, no-wrap
 msgid "COMPOSER_PREFER_STABLE"
 msgstr "COMPOSER_PREFER_STABLE"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1548
+#: ../doc/03-cli.md:1558
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--prefer-stable` option "
 "to `update` or `require`."
@@ -7026,13 +7064,13 @@ msgstr ""
 "価になります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1549
+#: ../doc/03-cli.md:1559
 #, no-wrap
 msgid "COMPOSER_PREFER_LOWEST"
 msgstr "COMPOSER_PREFER_LOWEST"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1553
+#: ../doc/03-cli.md:1563
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--prefer-lowest` option "
 "to `update` or `require`."
@@ -7041,13 +7079,13 @@ msgstr ""
 "価になります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1554
+#: ../doc/03-cli.md:1564
 #, no-wrap
 msgid "COMPOSER_PREFER_DEV_OVER_PRERELEASE"
 msgstr "COMPOSER_PREFER_DEV_OVER_PRERELEASE"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1561
+#: ../doc/03-cli.md:1571
 msgid ""
 "If set to `1`, when resolving dependencies with both `--prefer-stable` and "
 "`--prefer-lowest` enabled, dev versions are treated as more stable than "
@@ -7062,13 +7100,13 @@ msgstr ""
 "れる可能性があるブランチを優先したいときに便利です。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1562
+#: ../doc/03-cli.md:1572
 #, no-wrap
 msgid "COMPOSER_MINIMAL_CHANGES"
 msgstr "COMPOSER_MINIMAL_CHANGES"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1566
+#: ../doc/03-cli.md:1576
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--minimal-changes` "
 "option to `update`, `require` or `remove`."
@@ -7077,13 +7115,13 @@ msgstr ""
 "を渡すことと等価になります。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1567
+#: ../doc/03-cli.md:1577
 #, no-wrap
 msgid "COMPOSER_IGNORE_PLATFORM_REQ or COMPOSER_IGNORE_PLATFORM_REQS"
 msgstr "COMPOSER_IGNORE_PLATFORM_REQやCOMPOSER_IGNORE_PLATFORM_REQS"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1571
+#: ../doc/03-cli.md:1581
 msgid ""
 "If `COMPOSER_IGNORE_PLATFORM_REQS` set to `1`, it is the equivalent of "
 "passing the `--ignore-platform-reqs` argument.  Otherwise, specifying a "
@@ -7096,7 +7134,7 @@ msgstr ""
 "らの特定の要件を無視します。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1573
+#: ../doc/03-cli.md:1583
 msgid ""
 "For example, if a development workstation will never run database queries, "
 "this can be used to ignore the requirement for the database extensions to be "
@@ -7110,13 +7148,13 @@ msgstr ""
 "が有効になっていなくともパッケージをインストールします。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1574
+#: ../doc/03-cli.md:1584
 #, no-wrap
 msgid "COMPOSER_WITH_DEPENDENCIES"
 msgstr "COMPOSER_WITH_DEPENDENCIES"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1578
+#: ../doc/03-cli.md:1588
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--with-dependencies` "
 "option to `update`, `require` or `remove`."
@@ -7125,13 +7163,13 @@ msgstr ""
 "ションを渡すことと同じです。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1579
+#: ../doc/03-cli.md:1589
 #, no-wrap
 msgid "COMPOSER_WITH_ALL_DEPENDENCIES"
 msgstr "COMPOSER_WITH_ALL_DEPENDENCIES"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1583
+#: ../doc/03-cli.md:1593
 msgid ""
 "If set to `1`, it is the equivalent of passing the `--with-all-dependencies` "
 "option to `update`, `require` or `remove`."
@@ -7140,18 +7178,18 @@ msgstr ""
 "プションを渡すことと同じです。"
 
 #. type: Title ###
-#: ../doc/03-cli.md:1584
+#: ../doc/03-cli.md:1594
 #, no-wrap
 msgid "COMPOSER_TERMINAL_STATUS"
 msgstr "COMPOSER_TERMINAL_STATUS"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1587
+#: ../doc/03-cli.md:1597
 msgid "Controls terminal status reports. Defaults to `auto`."
 msgstr ""
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:1602
+#: ../doc/03-cli.md:1612
 msgid ""
 "`auto` sends OSC 7501 status reports and also sends OSC 9 progress reports "
 "when the environment identifies Windows Terminal (`WT_SESSION`), ConEmu "
@@ -7164,36 +7202,36 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:1602
+#: ../doc/03-cli.md:1612
 msgid "`off` disables status reports."
 msgstr ""
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:1602
+#: ../doc/03-cli.md:1612
 msgid "`7501` selects only OSC 7501."
 msgstr ""
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:1602
+#: ../doc/03-cli.md:1612
 msgid "`9;4` selects only OSC 9 progress reports."
 msgstr ""
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:1602
+#: ../doc/03-cli.md:1612
 msgid ""
 "`7501,9;4` selects both protocols, including in environments where automatic "
 "selection cannot recognize support."
 msgstr ""
 
 #. type: Bullet: '- '
-#: ../doc/03-cli.md:1602
+#: ../doc/03-cli.md:1612
 msgid ""
 "Any other value, such as `0` or `false`, disables status reports. Unknown "
 "entries in a comma-separated list are ignored."
 msgstr ""
 
 #. type: Plain text
-#: ../doc/03-cli.md:1606
+#: ../doc/03-cli.md:1616
 msgid ""
 "Protocol selection is resolved once for each console IO instance. All modes "
 "respect quiet output, disabled ANSI decoration, and redirected stderr.  "
@@ -7201,7 +7239,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../doc/03-cli.md:1615
+#: ../doc/03-cli.md:1625
 msgid ""
 "OSC 7501 is sent without querying the terminal. Supporting terminals can "
 "show Composer's state, messages, and reasons for waiting. Terminals that do "
@@ -7215,12 +7253,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../doc/03-cli.md:1617
+#: ../doc/03-cli.md:1627
 msgid "For example, in a POSIX shell:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: ../doc/03-cli.md:1618
+#: ../doc/03-cli.md:1628
 #, no-wrap
 msgid ""
 "COMPOSER_TERMINAL_STATUS=off composer install\n"
@@ -7228,13 +7266,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: ../doc/03-cli.md:1623
+#: ../doc/03-cli.md:1633
 #, no-wrap
 msgid "SHELL_VERBOSITY"
 msgstr "SHELL_VERBOSITY"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1631
+#: ../doc/03-cli.md:1641
 msgid ""
 "Since Composer uses [symfony/console](https://github.com/symfony/console), "
 "you can define the [verbosity level](https://symfony.com/doc/current/console/"
@@ -7254,7 +7292,7 @@ msgstr ""
 "できます。"
 
 #. type: Plain text
-#: ../doc/03-cli.md:1632
+#: ../doc/03-cli.md:1642
 msgid "&larr; [Libraries](02-libraries.md)  | [Schema](04-schema.md) &rarr;"
 msgstr ""
 "&larr; [ライブラリ](02-libraries.md)  | [スキーマ](04-schema.md) &rarr;"
@@ -10802,10 +10840,14 @@ msgstr ""
 
 #. type: Fenced code block (json)
 #: ../doc/05-repositories.md:216
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "{\n"
+#| "    \"providers-api\": \"https://packagist.org/providers/%package%.json\",\n"
+#| "}\n"
 msgid ""
 "{\n"
-"    \"providers-api\": \"https://packagist.org/providers/%package%.json\",\n"
+"    \"providers-api\": \"https://packagist.org/providers/%package%.json\"\n"
 "}\n"
 msgstr ""
 "{\n"
@@ -13451,9 +13493,9 @@ msgstr "スコープ付き："
 #. type: Plain text
 #: ../doc/06-config.md:279
 msgid ""
-"`on-block: false` means the advisory no longer blocks updates but is still "
-"reported in audit.  `on-audit: false` means the advisory still blocks "
-"updates but is no longer reported in audit."
+"`on-block: false` means the advisory is only ignored in audit. It still "
+"blocks updates.  `on-audit: false` means the advisory is only ignored for "
+"blocking. It is still reported in audit."
 msgstr ""
 
 #. type: Fenced code block (json)
@@ -13681,7 +13723,20 @@ msgstr ""
 
 #. type: Fenced code block (json)
 #: ../doc/06-config.md:384
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "{\n"
+#| "    \"config\": {\n"
+#| "        \"policy\": {\n"
+#| "            \"abandoned\": {\n"
+#| "                \"ignore\": {\n"
+#| "                    \"acme/*\": \"Scheduled for replacement next quarter.\",\n"
+#| "                    \"vendor/legacy\": {\"on-block\": false, \"reason\": \"Allow in updates but still report.\"}\n"
+#| "                }\n"
+#| "            }\n"
+#| "        }\n"
+#| "    }\n"
+#| "}\n"
 msgid ""
 "{\n"
 "    \"config\": {\n"
@@ -13689,7 +13744,7 @@ msgid ""
 "            \"abandoned\": {\n"
 "                \"ignore\": {\n"
 "                    \"acme/*\": \"Scheduled for replacement next quarter.\",\n"
-"                    \"vendor/legacy\": {\"on-block\": false, \"reason\": \"Allow in updates but still report.\"}\n"
+"                    \"vendor/legacy\": {\"on-audit\": false, \"reason\": \"Allow in updates but still report.\"}\n"
 "                }\n"
 "            }\n"
 "        }\n"

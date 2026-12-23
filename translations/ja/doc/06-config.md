@@ -276,9 +276,9 @@ where the ignore applies.
 
 ##### スコープ付き：
 
-`on-block: false` means the advisory no longer blocks updates but is still
-reported in audit.  `on-audit: false` means the advisory still blocks
-updates but is no longer reported in audit.
+`on-block: false` means the advisory is only ignored in audit. It still
+blocks updates.  `on-audit: false` means the advisory is only ignored for
+blocking. It is still reported in audit.
 
 ```json
 {
@@ -394,7 +394,7 @@ for all supported syntax variants.
             "abandoned": {
                 "ignore": {
                     "acme/*": "Scheduled for replacement next quarter.",
-                    "vendor/legacy": {"on-block": false, "reason": "Allow in updates but still report."}
+                    "vendor/legacy": {"on-audit": false, "reason": "Allow in updates but still report."}
                 }
             }
         }
