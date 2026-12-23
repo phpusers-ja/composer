@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
 "POT-Creation-Date: 2026-12-23 12:35+0900\n"
-"PO-Revision-Date: 2026-12-09 02:06+0900\n"
+"PO-Revision-Date: 2026-12-23 12:57+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
 "Language: ja\n"
@@ -3838,20 +3838,13 @@ msgstr "php composer.phar global require friendsofphp/php-cs-fixer\n"
 
 #. type: Plain text
 #: ../doc/03-cli.md:499
-#, fuzzy
-#| msgid ""
-#| "Now the `php-cs-fixer` binary is available globally. Make sure your "
-#| "global [vendor binaries](articles/vendor-binaries.md) directory is in "
-#| "your `$PATH` environment variable, you can get its location with the "
-#| "following command :"
 msgid ""
 "To run `php-cs-fixer` directly from any directory, add the global [vendor "
 "binaries](articles/vendor-binaries.md) directory to your shell's `PATH`. "
 "Print the absolute path to add:"
 msgstr ""
-"これで`php-cs-fixer`バイナリが大域的に使えるようになりました。大域的な[ベン"
-"ダーバイナリ](articles/vendor-binaries.md)ディレクトリが`$PATH`環境変数の中に"
-"あるようにしてください。インストールした場所は以下のコマンドで得られます。"
+"任意のディレクトリから直接`php-cs-fixer`を走らせるには、大域の[ベンダーバイナリ](articles/vendor-binaries.md)のディレクトリをシェルの`PATH`へ加えること。\n"
+"加える絶対パスを印字するにはこうしてください。"
 
 #. type: Fenced code block (shell)
 #: ../doc/03-cli.md:500
@@ -10840,18 +10833,14 @@ msgstr ""
 
 #. type: Fenced code block (json)
 #: ../doc/05-repositories.md:216
-#, fuzzy, no-wrap
-#| msgid ""
-#| "{\n"
-#| "    \"providers-api\": \"https://packagist.org/providers/%package%.json\",\n"
-#| "}\n"
+#, no-wrap
 msgid ""
 "{\n"
 "    \"providers-api\": \"https://packagist.org/providers/%package%.json\"\n"
 "}\n"
 msgstr ""
 "{\n"
-"    \"providers-api\": \"https://packagist.org/providers/%package%.json\",\n"
+"    \"providers-api\": \"https://packagist.org/providers/%package%.json\"\n"
 "}\n"
 
 # フィールド名なので訳しません。
@@ -13723,20 +13712,7 @@ msgstr ""
 
 #. type: Fenced code block (json)
 #: ../doc/06-config.md:384
-#, fuzzy, no-wrap
-#| msgid ""
-#| "{\n"
-#| "    \"config\": {\n"
-#| "        \"policy\": {\n"
-#| "            \"abandoned\": {\n"
-#| "                \"ignore\": {\n"
-#| "                    \"acme/*\": \"Scheduled for replacement next quarter.\",\n"
-#| "                    \"vendor/legacy\": {\"on-block\": false, \"reason\": \"Allow in updates but still report.\"}\n"
-#| "                }\n"
-#| "            }\n"
-#| "        }\n"
-#| "    }\n"
-#| "}\n"
+#, no-wrap
 msgid ""
 "{\n"
 "    \"config\": {\n"
@@ -13757,7 +13733,7 @@ msgstr ""
 "            \"abandoned\": {\n"
 "                \"ignore\": {\n"
 "                    \"acme/*\": \"Scheduled for replacement next quarter.\",\n"
-"                    \"vendor/legacy\": {\"on-block\": false, \"reason\": \"Allow in updates but still report.\"}\n"
+"                    \"vendor/legacy\": {\"on-audit\": false, \"reason\": \"Allow in updates but still report.\"}\n"
 "                }\n"
 "            }\n"
 "        }\n"
