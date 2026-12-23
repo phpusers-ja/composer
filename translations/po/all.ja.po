@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Composer\n"
 "POT-Creation-Date: 2026-12-23 12:35+0900\n"
-"PO-Revision-Date: 2026-12-23 12:57+0900\n"
+"PO-Revision-Date: 2026-12-23 13:12+0900\n"
 "Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: none\n"
 "Language: ja\n"
@@ -3698,6 +3698,12 @@ msgid ""
 "type=library`. The type must match exactly, wildcards are not supported.  "
 "Can be passed more than once. It can't be combined with package names."
 msgstr ""
+"**--type:**\n"
+"与えられた種別、例えば`--type=library`の、すべてのインストール済みパッケージ"
+"を再インストール。\n"
+"種別は厳密に合致しなければならず、ワイルドカードには対応していません。\n"
+"1度以上渡せます。\n"
+"パッケージ名とは組み合わせられません。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:457
@@ -3753,12 +3759,14 @@ msgstr ""
 #. type: Plain text
 #: ../doc/03-cli.md:470
 msgid "The command returns the following exit codes:"
-msgstr ""
+msgstr "コマンドは以下の終了コードを返します。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:474
 msgid "**0:** All platform requirements are satisfied."
 msgstr ""
+"**0:**\n"
+"すべてのプラットフォームの要件を充足。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:474
@@ -3766,6 +3774,9 @@ msgid ""
 "**1:** All required platform packages are present, but at least one version "
 "constraint is not satisfied."
 msgstr ""
+"**1:**\n"
+"すべての要求されたプラットフォームパッケージが存在しますが、少なくとも1つの版"
+"の制約が満たされていません。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:474
@@ -3773,6 +3784,9 @@ msgid ""
 "**2:** At least one required platform package is missing, even if other "
 "packages also fail version checks."
 msgstr ""
+"**2:**\n"
+"少なくとも1つの要求されたプラットフォームパッケージが欠けています。\n"
+"たとえ他のパッケージも版の検査に失敗しているにせよ、これにあたります。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:480
@@ -3843,7 +3857,9 @@ msgid ""
 "binaries](articles/vendor-binaries.md) directory to your shell's `PATH`. "
 "Print the absolute path to add:"
 msgstr ""
-"任意のディレクトリから直接`php-cs-fixer`を走らせるには、大域の[ベンダーバイナリ](articles/vendor-binaries.md)のディレクトリをシェルの`PATH`へ加えること。\n"
+"任意のディレクトリから直接`php-cs-fixer`を走らせるには、大域の[ベンダーバイナ"
+"リ](articles/vendor-binaries.md)のディレクトリをシェルの`PATH`へ加えるこ"
+"と。\n"
 "加える絶対パスを印字するにはこうしてください。"
 
 #. type: Fenced code block (shell)
@@ -3859,6 +3875,10 @@ msgid ""
 "vendor/bin`: a custom [`bin-dir`](06-config.md#bin-dir)  setting or "
 "[`COMPOSER_BIN_DIR`](#composer-bin-dir) can change it."
 msgstr ""
+"`COMPOSER_HOME/vendor/bin`であると仮定するのでなく、Composerが印字するパスを"
+"使うこと。\n"
+"独自の[`bin-dir`](06-config.md#bin-dir)設定や[`COMPOSER_BIN_DIR`](#composer-"
+"bin-dir)で変わり得ます。"
 
 #. type: Plain text
 #: ../doc/03-cli.md:509
@@ -4277,7 +4297,7 @@ msgstr "色彩コードは以下の通り。"
 #. type: Bullet: '- '
 #: ../doc/03-cli.md:639
 msgid "**green (=)**: Dependency is in the latest version and is up to date."
-msgstr "**green (=)**: 依存関係は最新バージョンであり、最新式です。"
+msgstr "**緑 (=)**: 依存関係は最新バージョンであり、最新式です。"
 
 #. type: Bullet: '- '
 #: ../doc/03-cli.md:639
@@ -4286,7 +4306,7 @@ msgid ""
 "backwards compatibility breaks according to semver, so upgrade when you can "
 "but it may involve work."
 msgstr ""
-"**yellow (`~`)**:\n"
+"**黄色 (`~`)**:\n"
 "依存関係に新しいバージョンが利用できるものがありますが、セマンティックバー"
 "ジョニングに於ける後方互換性の破壊が含まれます。\n"
 "そのため更新できそうならしても良いですが、作業が発生する可能性があります。"
@@ -4297,7 +4317,7 @@ msgid ""
 "**red (!)**: Dependency has a new version that is semver-compatible and you "
 "should upgrade it."
 msgstr ""
-"**red (!)**:\n"
+"**赤 (!)**:\n"
 "依存関係にセマンティックバージョニング上互換性のある新しいバージョンがあり、"
 "更新するべきです。"
 
@@ -4309,6 +4329,12 @@ msgid ""
 "time left is shown next to it. Such packages are listed, but do not count as "
 "outdated for `--strict`."
 msgstr ""
+"**無色 (c)**:\n"
+"依存関係に、より新しい版があり、それが今なお[冷却期間](06-config.md#cooldown)"
+"にあって、まだインストールできません。\n"
+"経過時間は隣に表示されます。\n"
+"そうしたパッケージが挙げられますが、`--strict`では期限切れとして計上されませ"
+"ん。"
 
 #. type: Plain text
 #: ../doc/03-cli.md:644
@@ -4402,6 +4428,11 @@ msgid ""
 "config.md#period), even when the policy is disabled or not blocking; `0` "
 "shows the newest releases regardless of the cooldown policy."
 msgstr ""
+"**--cooldown-period:**\n"
+"構成された[policy.cooldown.period](06-config.md#period)を上塗りします。\n"
+"たとえ、その方針が無効であったり、遮断されていなかったりするときであってもで"
+"す。\n"
+"`0`は、冷却の方針のいかんによらず、最新リリースを表示します。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:669
@@ -5159,6 +5190,11 @@ msgid ""
 "unreachable`, `audit.ignore` and `audit.ignore-abandoned` keys, it is "
 "ignored for all other keys."
 msgstr ""
+"**--json:**\n"
+"設定値をJSONで脱符号化。\n"
+"`extra.*`、`policy.*.ignore`、`policy.advisories.ignore-id`、`policy.ignore-"
+"unreachable`、`audit.ignore`、`audit.ignore-abandoned`のキーにのみ対応してお"
+"り、その他すべてのキーでは無視されます。"
 
 #. type: Bullet: '* '
 #: ../doc/03-cli.md:937
@@ -5982,6 +6018,10 @@ msgid ""
 "`export-ignore` in `.gitattributes` or listed in [archive.exclude](04-"
 "schema.md#archive) are archived too."
 msgstr ""
+"**--ignore-filters:**\n"
+"通常の除外の規則を適用しないため、`.gitattributes`で`export-ignore`と印がつい"
+"たファイルや[archive.exclude](04-schema.md#archive)に挙げられているものもアー"
+"カイブされます。"
 
 #. type: Title ##
 #: ../doc/03-cli.md:1229 ../doc/06-config.md:217 ../doc/06-config.md:356
@@ -6107,6 +6147,9 @@ msgid ""
 "that are unreachable or return a non-200 status code. See also "
 "[config.policy.ignore-unreachable](06-config.md#ignore-unreachable)."
 msgstr ""
+"**--ignore-unreachable:**\n"
+"到達不能か、200でない状態コードを返す依存関係の方針の源泉を無視。\n"
+"[config.policy.ignore-unreachable](06-config.md#ignore-unreachable)も参照。"
 
 #. type: Title ##
 #: ../doc/03-cli.md:1262
@@ -6342,6 +6385,8 @@ msgid ""
 "See [Caching Composer dependencies](articles/caching.md) for how to cache it "
 "in CI and container builds."
 msgstr ""
+"CIやコンテナの構築においてどうキャッシュするかについては、[Composerの依存関係"
+"のキャッシュ](articles/caching.md)を参照。"
 
 #. type: Title ###
 #: ../doc/03-cli.md:1346
@@ -7023,6 +7068,9 @@ msgid ""
 "If set to `1`, forces cooldown blocking on; if set to `0`, disables it. "
 "Overrides the [policy.cooldown.block](06-config.md#block-3) config option."
 msgstr ""
+"`1`に設定すれば、冷却の遮断を有効に強制します。\n"
+"`0`に設定すれば、無効にします。\n"
+"[policy.cooldown.block](06-config.md#block-3)の構成オプションを上塗りします。"
 
 #. type: Title ###
 #: ../doc/03-cli.md:1548
@@ -7180,6 +7228,8 @@ msgstr "COMPOSER_TERMINAL_STATUS"
 #: ../doc/03-cli.md:1597
 msgid "Controls terminal status reports. Defaults to `auto`."
 msgstr ""
+"端末の状態の報告を制御。\n"
+"既定で`auto`。"
 
 #. type: Bullet: '- '
 #: ../doc/03-cli.md:1612

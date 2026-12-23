@@ -473,10 +473,11 @@ php composer.phar reinstall --type=composer-plugin
 
 ### オプション
 
-* **--type:** Reinstall all installed packages of the given type, e.g.
-  `--type=library`. The type must match exactly, wildcards are not
-  supported.  Can be passed more than once. It can't be combined with
-  package names.
+* **--type:**
+  与えられた種別、例えば`--type=library`の、すべてのインストール済みパッケージを再インストール。
+  種別は厳密に合致しなければならず、ワイルドカードには対応していません。
+  1度以上渡せます。
+  パッケージ名とは組み合わせられません。
 * **--prefer-install:** パッケージをダウンロードする方法は`source`と`dist`の2つあります。
   Composerは`dist`を既定で使います。
   `--prefer-install=source`（または`--prefer-source`）を渡すと、Composerは、もしあれば`source`からインストールします。
@@ -509,13 +510,15 @@ check-platform-reqsコマンドはPHPと拡張のバージョンがインスト�
 updateやinstallとは異なり、このコマンドはconfig.platform設定を無視し、実際のプラットフォームパッケージを検査します。
 そのため要求されているプラットフォーム依存関係があることを確かめられます。
 
-The command returns the following exit codes:
+コマンドは以下の終了コードを返します。
 
-* **0:** All platform requirements are satisfied.
-* **1:** All required platform packages are present, but at least one
-  version constraint is not satisfied.
-* **2:** At least one required platform package is missing, even if other
-  packages also fail version checks.
+* **0:**
+  すべてのプラットフォームの要件を充足。
+* **1:**
+  すべての要求されたプラットフォームパッケージが存在しますが、少なくとも1つの版の制約が満たされていません。
+* **2:**
+  少なくとも1つの要求されたプラットフォームパッケージが欠けています。
+  たとえ他のパッケージも版の検査に失敗しているにせよ、これにあたります。
 
 ### オプション
 
@@ -537,17 +540,15 @@ globalコマンドでは、`install`、`remove`、`require`、`update`のよう�
 php composer.phar global require friendsofphp/php-cs-fixer
 ```
 
-To run `php-cs-fixer` directly from any directory, add the global [vendor
-binaries](articles/vendor-binaries.md) directory to your shell's
-`PATH`. Print the absolute path to add:
+任意のディレクトリから直接`php-cs-fixer`を走らせるには、大域の[ベンダーバイナリ](articles/vendor-binaries.md)のディレクトリをシェルの`PATH`へ加えること。
+加える絶対パスを印字するにはこうしてください。
 
 ```shell
 php composer.phar global config bin-dir --absolute
 ```
 
-Use the path printed by Composer rather than assuming it is
-`COMPOSER_HOME/vendor/bin`: a custom [`bin-dir`](06-config.md#bin-dir)
-setting or [`COMPOSER_BIN_DIR`](#composer-bin-dir) can change it.
+`COMPOSER_HOME/vendor/bin`であると仮定するのでなく、Composerが印字するパスを使うこと。
+独自の[`bin-dir`](06-config.md#bin-dir)設定や[`COMPOSER_BIN_DIR`](#composer-bin-dir)で変わり得ます。
 
 後になってバイナリを更新したいと思ったら、global updateを走らせられます。
 
@@ -687,16 +688,16 @@ php composer.phar show monolog/monolog 1.0.2
 
 色彩コードは以下の通り。
 
-- **green (=)**: 依存関係は最新バージョンであり、最新式です。
-- **yellow (`~`)**:
+- **緑 (=)**: 依存関係は最新バージョンであり、最新式です。
+- **黄色 (`~`)**:
   依存関係に新しいバージョンが利用できるものがありますが、セマンティックバージョニングに於ける後方互換性の破壊が含まれます。
   そのため更新できそうならしても良いですが、作業が発生する可能性があります。
-- **red (!)**:
+- **赤 (!)**:
   依存関係にセマンティックバージョニング上互換性のある新しいバージョンがあり、更新するべきです。
-- **uncolored (c)**: Dependency has a newer version that is still in the
-  [cooldown period](06-config.md#cooldown)  and cannot be installed yet; the
-  time left is shown next to it. Such packages are listed, but do not count
-  as outdated for `--strict`.
+- **無色 (c)**:
+  依存関係に、より新しい版があり、それが今なお[冷却期間](06-config.md#cooldown)にあって、まだインストールできません。
+  経過時間は隣に表示されます。
+  そうしたパッケージが挙げられますが、`--strict`では期限切れとして計上されません。
 
 When a cooldown period is configured, the latest version shown is the newest
 one the cooldown policy allows installing, so the output matches what
@@ -726,10 +727,10 @@ updated to. A dependency that is not found in any repository is shown as
   パッチ水準のセマンティックバージョニング上の互換性を伴う更新のみ示します。
 * **--sort-by-age (-A):**
   インストールされたバージョンの経過時間を表示し、古い順にパッケージを整列します。
-* **--cooldown-period:** Overrides the configured
-  [policy.cooldown.period](06-config.md#period), even when the policy is
-  disabled or not blocking; `0` shows the newest releases regardless of the
-  cooldown policy.
+* **--cooldown-period:**
+  構成された[policy.cooldown.period](06-config.md#period)を上塗りします。
+  たとえ、その方針が無効であったり、遮断されていなかったりするときであってもです。
+  `0`は、冷却の方針のいかんによらず、最新リリースを表示します。
 * **--format (-f):** 出力形式としてtext（既定）ないしjsonを選びます。
 * **--no-dev:** 時代遅れの開発用依存関係を表示しません。
 * **--locked:**
@@ -980,10 +981,9 @@ php composer.phar config --list
   なお、`--global`オプションと織り交ぜて使うことはできません。
 * **--absolute:**
   `*-dir`設定値を取得するとき、相対パスではなく絶対パスを返します。
-* **--json:** JSON decode the setting value. Only supported for `extra.*`,
-  `policy.*.ignore`, `policy.advisories.ignore-id`,
-  `policy.ignore-unreachable`, `audit.ignore` and `audit.ignore-abandoned`
-  keys, it is ignored for all other keys.
+* **--json:**
+  設定値をJSONで脱符号化。
+  `extra.*`、`policy.*.ignore`、`policy.advisories.ignore-id`、`policy.ignore-unreachable`、`audit.ignore`、`audit.ignore-abandoned`のキーにのみ対応しており、その他すべてのキーでは無視されます。
 * **--merge:** Merge the setting value with the current value instead of
   replacing it. Only supported for `extra.*` keys in combination with
   `--json`, and for `policy.*.ignore`, `policy.advisories.ignore-id`,
@@ -1288,9 +1288,8 @@ php composer.phar archive vendor/package 2.0.21 --format=zip
 * **--format (-f):** アーカイブ結果の形式です。tar、tar.gz、tar.bz2、zipのいずれかです（既定：「tar」）。
 * **--dir:** アーカイブをこのディレクトリに書き出します（既定：「.」）。
 * **--file:** 与えられたファイル名でアーカイブを書き出します。
-* **--ignore-filters:** Don't apply the usual exclude rules, so files marked
-  `export-ignore` in `.gitattributes` or listed in
-  [archive.exclude](04-schema.md#archive) are archived too.
+* **--ignore-filters:**
+  通常の除外の規則を適用しないため、`.gitattributes`で`export-ignore`と印がついたファイルや[archive.exclude](04-schema.md#archive)に挙げられているものもアーカイブされます。
 
 ## audit
 
@@ -1327,9 +1326,9 @@ php composer.phar audit
 * **--ignore-severity:**
   特定の深刻度の水準の勧告を無視します。
   複数の深刻度を無視するために1回以上渡せます。
-* **--ignore-unreachable:** Ignore repositories and dependency policy
-  sources that are unreachable or return a non-200 status code. See also
-  [config.policy.ignore-unreachable](06-config.md#ignore-unreachable).
+* **--ignore-unreachable:**
+  到達不能か、200でない状態コードを返す依存関係の方針の源泉を無視。
+  [config.policy.ignore-unreachable](06-config.md#ignore-unreachable)も参照。
 
 ## help
 
@@ -1403,8 +1402,7 @@ PHP 8.0+では影響がなくこの設定を無視します。
 Windowsにおいて既定では`C:\Users\<user>\AppData\Local\Composer`（もしくは`%LOCALAPPDATA%/Composer`）を指します。
 \*nixシステムでは[XDG Base Directory Specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html)に従い、`$XDG_CACHE_HOME/composer`を指します。他の\*nixシステムとmacOSにおいては`$COMPOSER_HOME/cache`を指します。
 
-See [Caching Composer dependencies](articles/caching.md) for how to cache it
-in CI and container builds.
+CIやコンテナの構築においてどうキャッシュするかについては、[Composerの依存関係のキャッシュ](articles/caching.md)を参照。
 
 ### COMPOSER_CAFILE
 
@@ -1596,9 +1594,9 @@ composer.json are still respected.
 
 ### COMPOSER_POLICY_COOLDOWN_BLOCK
 
-If set to `1`, forces cooldown blocking on; if set to `0`, disables
-it. Overrides the [policy.cooldown.block](06-config.md#block-3) config
-option.
+`1`に設定すれば、冷却の遮断を有効に強制します。
+`0`に設定すれば、無効にします。
+[policy.cooldown.block](06-config.md#block-3)の構成オプションを上塗りします。
 
 ### COMPOSER_NO_DEV
 
@@ -1639,7 +1637,8 @@ option.
 
 ### COMPOSER_TERMINAL_STATUS
 
-Controls terminal status reports. Defaults to `auto`.
+端末の状態の報告を制御。
+既定で`auto`。
 
 - `auto` sends OSC 7501 status reports and also sends OSC 9 progress reports
   when the environment identifies Windows Terminal (`WT_SESSION`), ConEmu
